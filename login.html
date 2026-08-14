@@ -1,0 +1,155 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Access the Caregiver Portal. Coordinate grocery orders, manage senior profiles, adjust recurring delivery schedules, and track active drop-offs.">
+  <meta name="keywords" content="caregiver login grocery, manage senior orders, recurring food delivery portal">
+  <meta name="author" content="Golden Care Groceries">
+  <title>Caregiver Login - Golden Care Groceries</title>
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body class="d-flex align-items-center justify-content-center" style="min-height: 100vh; position: relative; padding: 20px 0; background-color: var(--background) !important;">
+
+  <!-- Skip-to-content Link for Keyboard Users -->
+  <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+  <!-- Floating Settings Toggles in Top Right Corner -->
+  <div class="position-fixed top-0 end-0 m-3 d-flex gap-2" style="z-index: 1000;">
+    <button id="theme-toggle-btn-nav" class="btn btn-outline-custom d-flex align-items-center justify-content-center p-2" aria-label="Toggle dark mode" style="width: 44px; height: 44px; border-radius: 50%;">
+      <svg class="theme-icon-dark" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px;" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998z" /></svg>
+      <svg class="theme-icon-light" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px; display: none;" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M4.95 4.95l1.59 1.59m10.91 10.91l1.59 1.59M3 12h2.25m13.5 0H21M4.95 19.05l1.59-1.59m10.91-10.91l1.59-1.59M12 8.25a3.75 3.75 0 1,0 0 7.5 3.75 0 0,0 0-7.5z" /></svg>
+    </button>
+    <button id="a11y-rtl-btn-nav" class="btn btn-outline-custom d-flex align-items-center justify-content-center p-2 font-weight-bold" aria-label="Toggle right-to-left layout" style="width: 44px; height: 44px; border-radius: 50%; font-size: 0.85rem;">
+      RTL
+    </button>
+  </div>
+
+  <!-- Main Content Anchor -->
+  <main id="main-content" class="w-100">
+    <div class="container d-flex justify-content-center">
+      <section class="card p-4 border-2 shadow-sm w-100" style="max-width: 460px; border-radius: var(--border-radius-lg); background-color: var(--surface);">
+        
+        <!-- Brand name inside the box in top center -->
+        <div class="text-center mb-3">
+          <a class="navbar-brand-custom justify-content-center d-inline-flex align-items-center gap-2 text-decoration-none" href="index.html" style="font-size: 1.65rem; color: var(--primary);">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M12 14c-1-1.5-3-1.5-3 .5 0 2 3 4.5 3 4.5s3-2.5 3-4.5c0-2-2-2-3-.5z" fill="currentColor"></path></svg>
+            <span class="font-headings font-weight-bold">Golden Care</span>
+          </a>
+        </div>
+
+        <h1 class="h3 text-primary font-headings text-center mb-2">Caregiver Login</h1>
+        <p class="text-muted text-center mb-4" style="font-size: 0.95rem;">Log in to manage senior family profiles and delivery schedules.</p>
+
+        <!-- Login Form -->
+        <form id="caregiver-login-form" novalidate>
+          <div class="form-group-custom text-start">
+            <label for="login-email" class="form-label-custom">Email Address</label>
+            <input type="email" id="login-email" class="form-control-custom" required value="care@family.com" aria-label="Enter email">
+          </div>
+
+          <!-- Password Field with interactive eye toggle -->
+          <div class="form-group-custom text-start mb-3">
+            <label for="login-password" class="form-label-custom">Password</label>
+            <div class="position-relative">
+              <input type="password" id="login-password" class="form-control-custom pe-5" required value="password" aria-label="Enter password">
+              <button type="button" class="password-toggle-btn position-absolute top-50 translate-middle-y end-0 me-3 border-0 bg-transparent text-muted" aria-label="Toggle password visibility" style="cursor: pointer; z-index: 10; display: flex; align-items: center; min-height: 44px; width: 44px; justify-content: center;">
+                <svg class="eye-icon-show" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="width: 20px; height: 20px;" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z" /><circle cx="12" cy="12" r="3" /></svg>
+                <svg class="eye-icon-hide" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="width: 20px; height: 20px; display: none;" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.98 8.223A10.477 10.477 0 001.934 12C3.226 16.338 7.244 19.5 12 19.5c.993 0 1.953-.138 2.863-.395M6.228 6.228A10.45 10.45 0 0112 4.5c4.756 0 8.773 3.162 10.065 7.498a10.523 10.523 0 01-4.293 5.774M6.228 6.228L3 3m3.228 3.228l3.65 3.65m7.824 7.824L21 21m-2.228-2.228l-3.65-3.65m-2.807-2.807a3 3 0 11-4.243-4.243" /></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Remember me checkbox & forgot password in same row -->
+          <div class="d-flex justify-content-between align-items-center mb-4 text-sm flex-wrap gap-2">
+            <div class="form-check d-flex align-items-center gap-2 mb-0">
+              <input type="checkbox" id="login-remember" class="form-check-input" style="width: 18px; height: 18px; cursor: pointer;" checked>
+              <label for="login-remember" class="form-check-label mb-0" style="cursor: pointer; font-size: 0.95rem;">Remember Me</label>
+            </div>
+            <a href="#" class="text-primary font-weight-bold text-decoration-none" style="font-size: 0.95rem;">Forgot Password?</a>
+          </div>
+
+          <button type="submit" class="btn-custom btn-primary-custom w-100 py-3">
+            Enter Caregiver Portal
+          </button>
+        </form>
+
+        <!-- Social logins with original Google & Apple brand icons -->
+        <div class="my-4 text-center position-relative">
+          <hr class="text-muted">
+          <span class="position-absolute top-50 start-50 translate-middle px-3 bg-surface text-muted text-sm font-weight-bold">OR CONTINUE WITH</span>
+        </div>
+
+        <div class="d-flex gap-3 justify-content-center mb-4">
+          <button class="btn btn-outline-custom flex-fill py-2 d-flex align-items-center justify-content-center gap-2 text-sm font-weight-bold" style="border-radius: var(--border-radius-sm); min-height: 44px;" aria-label="Sign in with Google">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+            <span>Google</span>
+          </button>
+          <button class="btn btn-outline-custom flex-fill py-2 d-flex align-items-center justify-content-center gap-2 text-sm font-weight-bold" style="border-radius: var(--border-radius-sm); min-height: 44px;" aria-label="Sign in with Apple">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 4.17c.66-.81 1.11-1.93.99-3.06-1 .04-2.21.67-2.93 1.49-.62.69-1.16 1.84-1.01 2.96 1.12.09 2.27-.56 2.95-1.39z"/></svg>
+            <span>Apple</span>
+          </button>
+        </div>
+
+        <div class="pt-3 border-top text-center text-sm">
+          <p class="mb-0">Don't have a caregiver account? <a href="signup.html" class="text-primary font-weight-bold">Sign Up Now</a></p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- JS Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  
+  <script src="assets/js/theme-toggle.js"></script>
+  <script src="assets/js/accessibility.js"></script>
+  <script src="assets/js/main.js"></script>
+
+  <!-- Password view toggle script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Toggle password logic
+      document.querySelectorAll('.password-toggle-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          const input = btn.previousElementSibling;
+          const showIcon = btn.querySelector('.eye-icon-show');
+          const hideIcon = btn.querySelector('.eye-icon-hide');
+          if (input.type === 'password') {
+            input.type = 'text';
+            showIcon.style.display = 'none';
+            hideIcon.style.display = 'block';
+          } else {
+            input.type = 'password';
+            showIcon.style.display = 'block';
+            hideIcon.style.display = 'none';
+          }
+        });
+      });
+
+      // Login form handler
+      const loginForm = document.getElementById('caregiver-login-form');
+      if (loginForm) {
+        loginForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          localStorage.setItem('caregiver_logged_in', 'true');
+          
+          if (window.SeniorGrocery) {
+            window.SeniorGrocery.showToast('Login successful! Redirecting to Dashboard...', 'success');
+          }
+          
+          setTimeout(() => {
+            window.location.href = 'dashboard.html';
+          }, 1200);
+        });
+      }
+    });
+  </script>
+</body>
+</html>

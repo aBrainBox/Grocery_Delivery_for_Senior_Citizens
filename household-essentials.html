@@ -1,0 +1,312 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop non-grocery household staples: paper towels, laundry soaps, disinfectant sprays, and soft toilet papers. Clear layouts with large buttons.">
+  <meta name="keywords" content="household essentials, paper towels online, laundry soap seniors, senior household items">
+  <meta name="author" content="Golden Care Groceries">
+  <title>Household Essentials - Golden Care Groceries</title>
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+
+  <!-- Skip-to-content Link for Keyboard Users -->
+  <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+  <!-- Header / Navbar -->
+  <nav class="navbar navbar-expand-xl navbar-custom" aria-label="Main Navigation">
+    <div class="container">
+      <a class="navbar-brand-custom" href="index.html">
+        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M12 14c-1-1.5-3-1.5-3 .5 0 2 3 4.5 3 4.5s3-2.5 3-4.5c0-2-2-2-3-.5z" fill="currentColor"></path></svg>
+        <span>Golden Care</span>
+      </a>
+      
+      <button class="navbar-toggler" type="button" id="mobile-menu-toggle" aria-controls="navbar-nav-container" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbar-nav-container">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item dropdown-custom">
+            <a class="nav-link-custom dropdown-toggle" href="#" id="homeDropdown" role="button" aria-haspopup="true" aria-expanded="false">Home</a>
+            <div class="dropdown-menu-custom" aria-labelledby="homeDropdown">
+              <a class="dropdown-item-custom" href="index.html">Home - Senior Focus</a>
+              <a class="dropdown-item-custom" href="home-2.html">Home 2 - Caregiver Focus</a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom" href="shop.html">Shop</a>
+          </li>
+                    <li class="nav-item">
+            <a class="nav-link-custom" href="senior-favorites.html">Senior Favorites</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom" href="blog.html">Blog</a>
+          </li>
+                    <li class="nav-item">
+            <a class="nav-link-custom" href="dashboard.html">Dashboard</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom" href="contact.html">Contact</a>
+          </li>
+          
+                    <!-- Action buttons grouped horizontally on mobile -->
+          <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+            <div class="d-flex align-items-center gap-2 flex-wrap navbar-actions-group">
+              <a href="cart.html" class="nav-link-custom icon-only position-relative d-flex align-items-center justify-content-center border rounded" style="border-color: var(--border) !important; width: 44px; height: 44px; padding: 0;" aria-label="Shopping Cart">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px;" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1,0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0,1-1.12-1.243l1.264-12A1.125 1.125 0 0,1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 1,1-.75 0 .375.375 0 0,1 .75 0zm7.5 0a.375.375 0 1,1-.75 0 .375.375 0 0,1 .75 0z" /></svg>
+                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count-badge" style="display: none; font-size: 0.8rem;">0</span>
+              </a>
+              <button id="theme-toggle-btn-nav" class="btn btn-outline-custom d-flex align-items-center justify-content-center p-2" aria-label="Toggle dark mode" style="width: 44px; height: 44px; border-radius: 50%;">
+                <svg class="theme-icon-dark" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px;" aria-hidden="true"><path d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998z" /></svg>
+                <svg class="theme-icon-light" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px; display: none;" aria-hidden="true"><path d="M12 3v2.25m0 13.5V21M4.95 4.95l1.59 1.59m10.91 10.91l1.59 1.59M3 12h2.25m13.5 0H21M4.95 19.05l1.59-1.59m10.91-10.91l1.59-1.59M12 8.25a3.75 3.75 0 1,0 0 7.5 3.75 0 0,0 0-7.5z" /></svg>
+              </button>
+              <button id="a11y-rtl-btn-nav" class="btn btn-outline-custom d-flex align-items-center justify-content-center p-2 font-weight-bold" aria-label="Toggle right-to-left layout" style="width: 44px; height: 44px; border-radius: 50%; font-size: 0.85rem;">
+                RTL
+              </button>
+              <a href="signup.html" class="btn-custom btn-primary-custom" style="padding: 8px 20px; min-height: var(--touch-target-min); margin-top: 0 !important;">Sign Up</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content Anchor -->
+  <main id="main-content">
+    <div class="container py-5">
+      <!-- Breadcrumb / Heading -->
+      <div class="section-title-wrapper text-start mb-5">
+        <h1 class="h2 text-primary font-headings">Household Essentials</h1>
+        <p class="lead text-muted mb-0">Order non-grocery household staples with large click targets and simple checkout setups.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="product-card">
+            <div class="product-image-wrapper">
+              <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2" style="color: #65a30d;"><rect x="35" y="20" width="30" height="60" rx="3" fill="#f0fdf4"/><line x1="35" y1="40" x2="65" y2="40" stroke="#65a30d" stroke-dasharray="2,2"/><text x="38" y="55" fill="#365314" font-size="10" font-weight="bold">PAPER</text></svg>
+            </div>
+            <span class="product-category">Household</span>
+            <h2 class="h5 product-name">Thick Paper Towels</h2>
+            <span class="product-weight">Pack of 4 Rolls</span>
+            <div class="product-price-row">
+              <span class="product-price">$5.99</span>
+            </div>
+            <div class="product-actions-row">
+              <div class="d-flex align-items-center justify-content-between mb-2">
+                <span class="text-sm font-weight-bold">Quantity:</span>
+                <div class="qty-control-wrapper" role="group" aria-label="Quantity selector">
+                  <button class="qty-btn qty-btn-minus" aria-label="Decrease quantity">-</button>
+                  <input type="text" class="qty-input" value="1" readonly aria-label="Quantity select">
+                  <button class="qty-btn qty-btn-plus" aria-label="Increase quantity">+</button>
+                </div>
+              </div>
+              <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="5" data-product-name="Thick Paper Towels" data-product-price="5.99" data-product-weight="4 Rolls" data-product-image="assets/images/products/product-5.svg">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="product-card">
+            <div class="product-image-wrapper">
+              <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2" style="color: #2563eb;"><rect x="25" y="25" width="50" height="60" rx="8" fill="#eff6ff"/><path d="M40 25c0-10 20-10 20 0" stroke="#2563eb" stroke-width="3"/><circle cx="50" cy="55" r="15" fill="#3b82f6" opacity="0.3"/></svg>
+            </div>
+            <span class="product-category">Household</span>
+            <h2 class="h5 product-name">Laundry Detergent Pods</h2>
+            <span class="product-weight">30 count Box</span>
+            <div class="product-price-row">
+              <span class="product-price">$12.99</span>
+            </div>
+            <div class="product-actions-row">
+              <div class="d-flex align-items-center justify-content-between mb-2">
+                <span class="text-sm font-weight-bold">Quantity:</span>
+                <div class="qty-control-wrapper" role="group" aria-label="Quantity selector">
+                  <button class="qty-btn qty-btn-minus" aria-label="Decrease quantity">-</button>
+                  <input type="text" class="qty-input" value="1" readonly aria-label="Quantity select">
+                  <button class="qty-btn qty-btn-plus" aria-label="Increase quantity">+</button>
+                </div>
+              </div>
+              <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="9" data-product-name="Laundry Detergent" data-product-price="12.99" data-product-weight="30ct Box" data-product-image="assets/images/products/product-9.svg">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="product-card">
+            <div class="product-image-wrapper">
+              <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2" style="color: #0891b2;"><path d="M40 30h20v50H40V30z" fill="#ecfeff"/><path d="M45 30V20h10v10" stroke="#0891b2" stroke-width="3"/><ellipse cx="50" cy="55" rx="8" ry="12" fill="#0891b2" opacity="0.4"/></svg>
+            </div>
+            <span class="product-category">Household</span>
+            <h2 class="h5 product-name">Sensitive Skin Dish Soap</h2>
+            <span class="product-weight">18 oz Squeeze Bottle</span>
+            <div class="product-price-row">
+              <span class="product-price">$2.49</span>
+            </div>
+            <div class="product-actions-row">
+              <div class="d-flex align-items-center justify-content-between mb-2">
+                <span class="text-sm font-weight-bold">Quantity:</span>
+                <div class="qty-control-wrapper" role="group" aria-label="Quantity selector">
+                  <button class="qty-btn qty-btn-minus" aria-label="Decrease quantity">-</button>
+                  <input type="text" class="qty-input" value="1" readonly aria-label="Quantity select">
+                  <button class="qty-btn qty-btn-plus" aria-label="Increase quantity">+</button>
+                </div>
+              </div>
+              <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="11" data-product-name="Sensitive Dish Soap" data-product-price="2.49" data-product-weight="18 oz Bottle" data-product-image="assets/images/products/product-11.svg">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="product-card">
+            <div class="product-image-wrapper">
+              <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2" style="color: #64748b;"><circle cx="50" cy="50" r="28" fill="#f8fafc"/><circle cx="50" cy="50" r="12" fill="#e2e8f0"/><line x1="50" y1="22" x2="50" y2="78" stroke="#cbd5e1" stroke-dasharray="2,2"/></svg>
+            </div>
+            <span class="product-category">Household</span>
+            <h2 class="h5 product-name">Ultra Soft Toilet Paper</h2>
+            <span class="product-weight">Pack of 6 Double Rolls</span>
+            <div class="product-price-row">
+              <span class="product-price">$6.49</span>
+            </div>
+            <div class="product-actions-row">
+              <div class="d-flex align-items-center justify-content-between mb-2">
+                <span class="text-sm font-weight-bold">Quantity:</span>
+                <div class="qty-control-wrapper" role="group" aria-label="Quantity selector">
+                  <button class="qty-btn qty-btn-minus" aria-label="Decrease quantity">-</button>
+                  <input type="text" class="qty-input" value="1" readonly aria-label="Quantity select">
+                  <button class="qty-btn qty-btn-plus" aria-label="Increase quantity">+</button>
+                </div>
+              </div>
+              <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="12" data-product-name="Ultra Soft Toilet Paper" data-product-price="6.49" data-product-weight="6 Double Rolls" data-product-image="assets/images/products/product-12.svg">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="product-card">
+            <div class="product-image-wrapper">
+              <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2" style="color: #ec4899;"><rect x="35" y="35" width="30" height="45" rx="5" fill="#fce7f3"/><path d="M45 35V20l15 5-5 10" stroke="#ec4899" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="55" r="8" fill="#ec4899" opacity="0.3"/></svg>
+            </div>
+            <span class="product-category">Household</span>
+            <h2 class="h5 product-name">Multi-Surface Disinfectant</h2>
+            <span class="product-weight">32 oz Spray Bottle</span>
+            <div class="product-price-row">
+              <span class="product-price">$3.99</span>
+            </div>
+            <div class="product-actions-row">
+              <div class="d-flex align-items-center justify-content-between mb-2">
+                <span class="text-sm font-weight-bold">Quantity:</span>
+                <div class="qty-control-wrapper" role="group" aria-label="Quantity selector">
+                  <button class="qty-btn qty-btn-minus" aria-label="Decrease quantity">-</button>
+                  <input type="text" class="qty-input" value="1" readonly aria-label="Quantity select">
+                  <button class="qty-btn qty-btn-plus" aria-label="Increase quantity">+</button>
+                </div>
+              </div>
+              <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="13" data-product-name="Multi-Surface Spray" data-product-price="3.99" data-product-weight="32 oz Spray" data-product-image="assets/images/products/product-13.svg">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <a class="footer-logo" href="index.html">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M12 14c-1-1.5-3-1.5-3 .5 0 2 3 4.5 3 4.5s3-2.5 3-4.5c0-2-2-2-3-.5z" fill="currentColor"></path></svg>
+            <span>Golden Care</span>
+          </a>
+          <div class="footer-social-icons d-flex gap-3 mt-3 mb-4">
+            <a href="#" class="text-muted" aria-label="Follow us on Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"/></svg>
+            </a>
+            <a href="#" class="text-muted" aria-label="Follow us on Twitter">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+            </a>
+            <a href="#" class="text-muted" aria-label="Follow us on Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="#" class="text-muted" aria-label="Follow us on YouTube">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M23.498 6.163a3.003 3.003 0 00-2.11-2.107C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.388.511a3.003 3.003 0 00-2.11 2.107C0 8.053 0 12 0 12s0 3.947.502 5.837a3.003 3.003 0 002.11 2.107c1.883.511 9.388.511 9.388.511s7.505 0 9.388-.511a3.003 3.003 0 002.11-2.107c.502-1.89.502-5.837.502-5.837s0-3.947-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </div>
+          <p class="mb-1 text-sm"><strong>Phone:</strong> <a href="tel:18005550199" class="text-decoration-none text-muted">1-800-555-0199</a></p>
+          <p class="mb-1 text-sm"><strong>Email:</strong> <a href="mailto:support@goldencaregroceries.com" class="text-decoration-none text-muted">support@goldencaregroceries.com</a></p>
+          <p class="mb-0 text-sm"><strong>Hours:</strong> Mon - Sun, 7am - 8pm</p>
+        </div>
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <h2 class="footer-heading">Shop</h2>
+          <ul class="footer-links">
+            <li class="footer-link-item"><a href="shop.html">Fresh Produce</a></li>
+            <li class="footer-link-item"><a href="shop.html">Pantry Staples</a></li>
+            <li class="footer-link-item"><a href="shop.html">Dairy & Fresh Eggs</a></li>
+            <li class="footer-link-item"><a href="shop.html">Bakery Products</a></li>
+            <li class="footer-link-item"><a href="household-essentials.html">Household Essentials</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <h2 class="footer-heading">Customer Support</h2>
+          <ul class="footer-links">
+            <li class="footer-link-item"><a href="index.html#how-it-works">How It Works</a></li>
+            <li class="footer-link-item"><a href="contact.html">Delivery Information</a></li>
+            <li class="footer-link-item"><a href="home-2.html#pricing-plans">Recurring Delivery Plans</a></li>
+            <li class="footer-link-item"><a href="login.html">Order Tracking</a></li>
+            <li class="footer-link-item"><a href="index.html#faq-section">Frequently Asked Questions</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <h2 class="footer-heading">Family & Caregivers</h2>
+          <ul class="footer-links">
+            <li class="footer-link-item"><a href="login.html">Caregiver Dashboard</a></li>
+            <li class="footer-link-item"><a href="login.html">Senior Profiles</a></li>
+            <li class="footer-link-item"><a href="login.html">Saved Shopping Lists</a></li>
+            <li class="footer-link-item"><a href="login.html">Order History</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 Golden Care Groceries. All rights reserved. Designed for dignity and simplicity.</p>
+        <div class="d-flex gap-3">
+          <a href="#" class="text-muted text-decoration-none">Privacy Policy</a>
+          <a href="#" class="text-muted text-decoration-none">Terms of Service</a>
+          <a href="#" class="text-muted text-decoration-none">Accessibility Statement</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  
+  <script src="assets/js/theme-toggle.js"></script>
+  <script src="assets/js/accessibility.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/animations.js"></script>
+</body>
+</html>

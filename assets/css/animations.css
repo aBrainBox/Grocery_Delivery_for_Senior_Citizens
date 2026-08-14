@@ -1,0 +1,120 @@
+/* --- Animations Styles --- */
+
+/* Page transition elements */
+.fade-up-element {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.fade-in-element {
+  opacity: 0;
+}
+
+/* Micro-interaction hovers */
+.btn-hover-grow {
+  transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.btn-hover-grow:hover {
+  transform: scale(1.03);
+}
+
+.card-hover-shadow {
+  transition: box-shadow 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+.card-hover-shadow:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--box-shadow-lg);
+  border-color: var(--primary);
+}
+
+/* Notification micro-animations */
+.notification-bell-ring {
+  animation: bellRing 1.5s infinite;
+  display: inline-block;
+}
+
+@keyframes bellRing {
+  0%, 100% { transform: rotate(0); }
+  10%, 30% { transform: rotate(10deg); }
+  20%, 40% { transform: rotate(-10deg); }
+  50% { transform: rotate(0); }
+}
+
+/* Timeline Pulse animation for current tracking step */
+.timeline-step.active .timeline-icon-box {
+  animation: pulseGreen 2s infinite;
+}
+
+@keyframes pulseGreen {
+  0% {
+    box-shadow: 0 0 0 0 rgba(22, 101, 52, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(22, 101, 52, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(22, 101, 52, 0);
+  }
+}
+
+.dark-mode .timeline-step.active .timeline-icon-box {
+  animation: pulseGreenDark 2s infinite;
+}
+
+@keyframes pulseGreenDark {
+  0% {
+    box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(74, 222, 128, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(74, 222, 128, 0);
+  }
+}
+
+/* Quantity change highlight */
+.qty-highlight {
+  animation: highlightChange 0.3s ease-out;
+}
+
+@keyframes highlightChange {
+  0% { background-color: var(--success-bg); }
+  100% { background-color: transparent; }
+}
+
+/* Checkout progress animation */
+.progress-line-loading {
+  background: linear-gradient(90deg, var(--border) 0%, var(--primary) 50%, var(--border) 100%);
+  background-size: 200% 100%;
+  animation: progressMoving 1.5s infinite linear;
+}
+
+@keyframes progressMoving {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Toast entrance and exit */
+@keyframes slideInRight {
+  from {
+    transform: translateX(120%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+.toast-exit {
+  animation: fadeOut 0.3s forwards;
+}

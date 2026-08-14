@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Caregiver Portal Dashboard. Coordinate weekly grocery orders, schedule deliveries, manage address coordinates, and track drop-offs.">
+  <meta name="keywords" content="caregiver portal, senior care grocery dashboard, schedule eldercare food delivery">
+  <meta name="author" content="Golden Care Groceries">
+  <title>Caregiver Dashboard - Golden Care Groceries</title>
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+
+  <!-- Skip-to-content Link for Keyboard Users -->
+  <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+  <!-- Simplified Header (Brand Logo left, Settings right) -->
+  <header class="py-3 border-bottom mb-4" style="background-color: var(--surface);">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a class="navbar-brand-custom d-flex align-items-center gap-2 text-decoration-none" href="index.html" style="font-size: 1.5rem; color: var(--primary);">
+        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M12 14c-1-1.5-3-1.5-3 .5 0 2 3 4.5 3 4.5s3-2.5 3-4.5c0-2-2-2-3-.5z" fill="currentColor"></path></svg>
+        <span class="font-headings font-weight-bold">Golden Care</span>
+      </a>
+      <div class="d-flex gap-2">
+        <button id="theme-toggle-btn-nav" class="btn btn-outline-custom d-flex align-items-center justify-content-center p-2" aria-label="Toggle dark mode" style="width: 44px; height: 44px; border-radius: 50%;">
+          <svg class="theme-icon-dark" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px;" aria-hidden="true"><path d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998z" /></svg>
+          <svg class="theme-icon-light" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px; display: none;" aria-hidden="true"><path d="M12 3v2.25m0 13.5V21M4.95 4.95l1.59 1.59m10.91 10.91l1.59 1.59M3 12h2.25m13.5 0H21M4.95 19.05l1.59-1.59m10.91-10.91l1.59-1.59M12 8.25a3.75 3.75 0 1,0 0 7.5 3.75 0 0,0 0-7.5z" /></svg>
+        </button>
+        <button id="a11y-rtl-btn-nav" class="btn btn-outline-custom d-flex align-items-center justify-content-center p-2 font-weight-bold" aria-label="Toggle right-to-left layout" style="width: 44px; height: 44px; border-radius: 50%; font-size: 0.85rem;">
+          RTL
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Anchor -->
+  <main id="main-content">
+    <div class="container py-5">
+      
+      <!-- Top header layout -->
+      <div class="d-flex justify-content-between align-items-center mb-5 flex-wrap gap-3">
+        <div>
+          <h1 class="h2 text-primary font-headings mb-0">Caregiver Dashboard</h1>
+          <p class="text-muted mb-0">Coordinate groceries, recurring delivery plans, and profiles for senior family members.</p>
+        </div>
+        <a href="index.html" class="btn btn-outline-secondary font-weight-bold px-4 py-2" style="border-radius: var(--border-radius-sm);">
+          Exit Dashboard
+        </a>
+      </div>
+
+      <div class="row g-4">
+        <!-- Profiles picker sidebar -->
+        <div class="col-lg-4">
+          <div class="card p-4 border-2 shadow-sm" style="border-radius: var(--border-radius-md);">
+            <h2 class="h4 text-primary mb-3 font-headings">Senior Profiles</h2>
+            <div id="caregiver-profiles-list">
+              <!-- Dynamically populated by caregiver-dashboard.js -->
+            </div>
+            <button class="btn btn-outline-success w-100 py-2 mt-3 font-weight-bold text-sm" style="border-radius: var(--border-radius-sm);" data-bs-toggle="modal" data-bs-target="#editProfileModal">
+              Edit Address & Instructions
+            </button>
+          </div>
+        </div>
+
+        <!-- Details tabs pane -->
+        <div class="col-lg-8">
+          <div class="dashboard-container">
+            <h2 class="h3 text-success font-headings mb-3" id="senior-detail-name">Grandma Betty</h2>
+            
+            <!-- Address and Preferences summary panel -->
+            <div class="glass-summary-card mb-4 text-sm">
+              <p class="mb-1"><strong>Delivery Location:</strong> <span id="senior-address-text">Loading...</span></p>
+              <p class="mb-1"><strong>Gate / Driver Instructions:</strong> <span id="senior-instructions-text">Loading...</span></p>
+              <p class="mb-1"><strong>Preferred Time Window:</strong> <span id="senior-window-text">Loading...</span></p>
+              <p class="mb-0"><strong>Dietary / Substitution Preference:</strong> <span id="senior-notes-text">Loading...</span></p>
+            </div>
+
+            <!-- Tab Navigation headers -->
+            <ul class="nav nav-tabs border-bottom mb-4 text-sm font-weight-bold" role="tablist" style="font-size: 1.05rem;">
+              <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="tab-orders" data-bs-toggle="tab" data-bs-target="#panel-orders" type="button" role="tab" aria-controls="panel-orders" aria-selected="true">Active Deliveries</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="tab-recurring" data-bs-toggle="tab" data-bs-target="#panel-recurring" type="button" role="tab" aria-controls="panel-recurring" aria-selected="false">Recurring Schedules</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="tab-lists" data-bs-toggle="tab" data-bs-target="#panel-lists" type="button" role="tab" aria-controls="panel-lists" aria-selected="false">Place Grocery Orders</button>
+              </li>
+            </ul>
+
+            <!-- Tab Contents Panels -->
+            <div class="tab-content">
+              <!-- Active orders progress tracker -->
+              <div class="tab-pane fade show active" id="panel-orders" role="tabpanel" aria-labelledby="tab-orders">
+                <h3 class="visually-hidden">Active Deliveries</h3>
+                <div id="caregiver-active-orders">
+                  <!-- Loaded dynamically -->
+                </div>
+              </div>
+
+              <!-- Recurring slots picker -->
+              <div class="tab-pane fade" id="panel-recurring" role="tabpanel" aria-labelledby="tab-recurring">
+                <h3 class="visually-hidden">Recurring Delivery Schedules</h3>
+                <div id="caregiver-recurring-orders">
+                  <!-- Loaded dynamically -->
+                </div>
+              </div>
+
+              <!-- Quick place grocery orders -->
+              <div class="tab-pane fade" id="panel-lists" role="tabpanel" aria-labelledby="tab-lists">
+                <h3 class="visually-hidden">Place Grocery Orders</h3>
+                <p class="text-muted text-sm mb-4">Easily place grocery orders or order pre-configured boxes directly on behalf of this senior member.</p>
+                <div id="caregiver-saved-lists">
+                  <!-- Loaded dynamically -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Edit Profile Modal container -->
+  <div class="modal fade" id="editProfileModal" tabindex="-1" aria-labelledby="editProfileModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" style="max-width: 600px;">
+      <div class="modal-content border-2" style="border-radius: var(--border-radius-md);">
+        <div class="modal-header border-bottom">
+          <h2 class="modal-title h5 font-headings text-primary" id="editProfileModalLabel">Edit Delivery Specifications</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="edit-profile-form">
+            <div class="form-group-custom">
+              <label for="edit-senior-name" class="form-label-custom">Senior Name *</label>
+              <input type="text" id="edit-senior-name" class="form-control-custom" required>
+            </div>
+            
+            <div class="form-group-custom">
+              <label for="edit-senior-address" class="form-label-custom">Delivery Street Address *</label>
+              <input type="text" id="edit-senior-address" class="form-control-custom" required>
+            </div>
+
+            <div class="form-group-custom">
+              <label for="edit-senior-instructions" class="form-label-custom">Drop-off / Gate Instructions</label>
+              <textarea id="edit-senior-instructions" class="form-control-custom" rows="3"></textarea>
+            </div>
+
+            <div class="form-group-custom">
+              <label for="edit-senior-window" class="form-label-custom">Preferred Delivery Window</label>
+              <select id="edit-senior-window" class="form-select-custom">
+                <option value="morning">Morning (8am - 12pm)</option>
+                <option value="afternoon">Afternoon (12pm - 4pm)</option>
+                <option value="evening">Evening (4pm - 8pm)</option>
+              </select>
+            </div>
+
+            <div class="form-group-custom">
+              <label for="edit-senior-notes" class="form-label-custom">Dietary / Personal Notes</label>
+              <textarea id="edit-senior-notes" class="form-control-custom" rows="2"></textarea>
+            </div>
+
+            <div class="d-flex justify-content-end gap-2 mt-4">
+              <button type="button" class="btn btn-outline-secondary px-4 py-2" data-bs-dismiss="modal" style="border-radius: var(--border-radius-sm);">Cancel</button>
+              <button type="submit" class="btn-custom btn-primary-custom">Save Changes</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- JS Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <script src="assets/js/theme-toggle.js"></script>
+  <script src="assets/js/accessibility.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/caregiver-dashboard.js"></script>
+  <script src="assets/js/animations.js"></script>
+</body>
+</html>

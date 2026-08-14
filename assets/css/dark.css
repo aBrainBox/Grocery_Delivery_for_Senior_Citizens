@@ -1,0 +1,159 @@
+/* --- Dark Mode Custom Variable Overrides --- */
+
+.dark-mode {
+  --background: #0B1220;
+  --surface: #111827;
+  --surface-hover: #1e293b;
+  
+  --primary: #4ADE80;
+  --primary-hover: #22c55e;
+  --secondary: #60a5fa;
+  --secondary-hover: #3b82f6;
+  
+  --accent: #FBBF24;
+  --accent-hover: #f59e0b;
+  
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94a3b8;
+  --text-light: #0f172a; /* In dark mode, light text is dark on light badges */
+  
+  --border: #334155;
+  --border-focus: #4ADE80;
+  
+  --success-bg: rgba(74, 222, 128, 0.15);
+  --danger-bg: rgba(239, 68, 68, 0.15);
+  --info-bg: rgba(6, 182, 212, 0.15);
+  
+  --box-shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
+  --box-shadow-md: 0 4px 6px -1px rgba(0,0,0,0.3);
+  --box-shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.4);
+}
+
+/* Ensure glassmorphism cards adapt nicely to dark mode backgrounds */
+.dark-mode .glass-summary-card {
+  background: rgba(30, 41, 59, 0.6);
+  border-color: rgba(51, 65, 85, 0.7);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+/* Dark mode overrides for other specific elements */
+.dark-mode .hero-section {
+  background: linear-gradient(135deg, #092c15 0%, #081a11 100%);
+}
+
+.dark-mode .step-number {
+  background-color: var(--success-bg);
+  color: var(--primary);
+}
+
+.dark-mode .btn-accent-custom {
+  color: #0b1220;
+}
+
+/* Make sure dropdown menus are clear in dark mode */
+.dark-mode .dropdown-menu-custom {
+  background-color: var(--surface);
+  border-color: var(--border);
+}
+
+
+
+/* Form and input element adjustments */
+.dark-mode .form-control-custom,
+.dark-mode .form-select-custom,
+.dark-mode .form-control,
+.dark-mode .form-select {
+  background-color: var(--surface) !important;
+  border-color: var(--border) !important;
+  color: var(--text-primary) !important;
+}
+
+.dark-mode .form-select {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23cbd5e1' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e") !important;
+}
+
+.dark-mode .form-select option {
+  background-color: var(--surface) !important;
+  color: var(--text-primary) !important;
+}
+
+/* --- Additional Dark Mode Visibility Fixes --- */
+
+/* Hero Text Visibility & Contrast */
+.dark-mode .hero-section .hero-title,
+.dark-mode .hero-section h1,
+.dark-mode .hero-section h2 {
+  color: #ffffff !important;
+}
+
+.dark-mode .hero-lead,
+.dark-mode .hero-section .hero-lead,
+.dark-mode .hero-section p,
+.dark-mode .lead,
+.dark-mode .text-muted {
+  color: #cbd5e1 !important;
+}
+
+/* Caregiver Hero Overrides */
+.dark-mode .hero-caregiver {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%) !important;
+}
+
+.dark-mode .text-secondary-custom {
+  color: #60a5fa !important;
+}
+
+.dark-mode .btn-outline-secondary-custom {
+  border-color: #60a5fa !important;
+  color: #60a5fa !important;
+}
+
+.dark-mode .btn-outline-secondary-custom:hover {
+  background-color: #60a5fa !important;
+  color: #0f172a !important;
+}
+
+/* Universal Section & Cards bg adaptation */
+.dark-mode .bg-light {
+  background-color: var(--surface) !important;
+  color: var(--text-primary) !important;
+}
+
+.dark-mode .card,
+.dark-mode .card.bg-light {
+  background-color: var(--surface) !important;
+  border-color: var(--border) !important;
+  color: var(--text-primary) !important;
+}
+
+.dark-mode .card h2,
+.dark-mode .card h3,
+.dark-mode .card h4,
+.dark-mode .card h5 {
+  color: var(--text-primary) !important;
+}
+
+.dark-mode .card p,
+.dark-mode .card span,
+.dark-mode .card li {
+  color: var(--text-secondary) !important;
+}
+
+.dark-mode .card .text-muted,
+.dark-mode .card .product-weight {
+  color: var(--text-muted) !important;
+}
+
+/* Fix product controls */
+.dark-mode .qty-control-wrapper {
+  background-color: var(--surface-hover) !important;
+  border-color: var(--border) !important;
+}
+
+.dark-mode .qty-btn,
+.dark-mode .qty-input {
+  color: var(--text-primary) !important;
+}
+
+

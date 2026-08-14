@@ -1,1 +1,782 @@
-yffugi
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Simple, dependable grocery delivery service for seniors. Large text, easy ordering, and trusted support for family members and caregivers.">
+  <meta name="keywords"
+    content="grocery delivery seniors, grocery care caregiver, senior shopping assistance, simple grocery delivery">
+  <meta name="author" content="Golden Care Groceries">
+  <title>Golden Care Groceries - Dependable Grocery Delivery for Seniors</title>
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+
+<body>
+
+  <!-- Skip-to-content Link for Keyboard Users -->
+  <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+  <!-- Header / Navbar -->
+  <nav class="navbar navbar-expand-xl navbar-custom" aria-label="Main Navigation">
+    <div class="container">
+      <a class="navbar-brand-custom" href="index.html">
+        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <path d="M16 10a4 4 0 0 1-8 0"></path>
+          <path d="M12 14c-1-1.5-3-1.5-3 .5 0 2 3 4.5 3 4.5s3-2.5 3-4.5c0-2-2-2-3-.5z" fill="currentColor"></path>
+        </svg>
+        <span>Golden Care</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" id="mobile-menu-toggle" aria-controls="navbar-nav-container"
+        aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbar-nav-container">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item dropdown-custom">
+            <a class="nav-link-custom dropdown-toggle active" href="#" id="homeDropdown" role="button"
+              aria-haspopup="true" aria-expanded="false">Home</a>
+            <div class="dropdown-menu-custom" aria-labelledby="homeDropdown">
+              <a class="dropdown-item-custom active" href="index.html">Home - Senior Focus</a>
+              <a class="dropdown-item-custom" href="home-2.html">Home 2 - Caregiver Focus</a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom" href="shop.html">Shop</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom" href="senior-favorites.html">Senior Favorites</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom" href="blog.html">Blog</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom" href="dashboard.html">Dashboard</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom" href="contact.html">Contact</a>
+          </li>
+
+          <!-- Action buttons grouped horizontally on mobile -->
+          <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+            <div class="d-flex align-items-center gap-2 flex-wrap navbar-actions-group">
+              <a href="cart.html"
+                class="nav-link-custom icon-only position-relative d-flex align-items-center justify-content-center border rounded"
+                style="border-color: var(--border) !important; width: 44px; height: 44px; padding: 0;"
+                aria-label="Shopping Cart">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                  stroke="currentColor" style="width: 20px; height: 20px;" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M15.75 10.5V6a3.75 3.75 0 1,0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0,1-1.12-1.243l1.264-12A1.125 1.125 0 0,1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 1,1-.75 0 .375.375 0 0,1 .75 0zm7.5 0a.375.375 0 1,1-.75 0 .375.375 0 0,1 .75 0z" />
+                </svg>
+                <span
+                  class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count-badge"
+                  style="display: none; font-size: 0.8rem;">0</span>
+              </a>
+              <button id="theme-toggle-btn-nav"
+                class="btn btn-outline-custom d-flex align-items-center justify-content-center p-2"
+                aria-label="Toggle dark mode" style="width: 44px; height: 44px; border-radius: 50%;">
+                <svg class="theme-icon-dark" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                  stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px;" aria-hidden="true">
+                  <path
+                    d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998z" />
+                </svg>
+                <svg class="theme-icon-light" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                  stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px; display: none;"
+                  aria-hidden="true">
+                  <path
+                    d="M12 3v2.25m0 13.5V21M4.95 4.95l1.59 1.59m10.91 10.91l1.59 1.59M3 12h2.25m13.5 0H21M4.95 19.05l1.59-1.59m10.91-10.91l1.59-1.59M12 8.25a3.75 3.75 0 1,0 0 7.5 3.75 0 0,0 0-7.5z" />
+                </svg>
+              </button>
+              <button id="a11y-rtl-btn-nav"
+                class="btn btn-outline-custom d-flex align-items-center justify-content-center p-2 font-weight-bold"
+                aria-label="Toggle right-to-left layout"
+                style="width: 44px; height: 44px; border-radius: 50%; font-size: 0.85rem;">
+                RTL
+              </button>
+              <a href="signup.html" class="btn-custom btn-primary-custom"
+                style="padding: 8px 20px; min-height: var(--touch-target-min); margin-top: 0 !important;">Sign Up</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content Anchor -->
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <h1 id="hero-title" class="hero-title">Groceries Delivered With Care</h1>
+            <p class="hero-lead">Simple grocery delivery for seniors. Enjoy easy ordering, friendly delivery assistance,
+              and dependable customer support for your household needs.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="shop.html" class="btn-custom btn-primary-custom">
+                <span class="icon-with-text">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 00-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 00-16.536-1.84M7.5 14.25L5.106 5.272M6 20.25a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm12.75 0a.75.75 0 11-1.5 0 .75.75 0 011.5 0z" />
+                  </svg>
+                  <span>Start Shopping Now</span>
+                </span>
+              </a>
+              <a href="home-2.html" class="btn-custom btn-outline-custom">Order for a Loved One</a>
+            </div>
+          </div>
+          <div class="col-lg-6 hero-illustration text-center">
+            <!-- Accessible Senior Delivery SVG Illustration -->
+            <svg viewBox="0 0 500 400" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg"
+              aria-label="Illustration of a friendly helper delivering a grocery box to an elder citizen at their doorstep">
+              <rect width="100%" height="100%" fill="none" />
+              <!-- Background home door -->
+              <rect x="320" y="80" width="120" height="280" rx="10" fill="#e2e8f0" />
+              <rect x="330" y="90" width="100" height="270" rx="5" fill="#f1f5f9" />
+              <circle cx="345" cy="220" r="8" fill="#d97706" />
+              <rect x="320" y="340" width="120" height="20" fill="#cbd5e1" />
+
+              <!-- Pathway / Ground -->
+              <ellipse cx="250" cy="350" rx="220" ry="30" fill="#cbd5e1" opacity="0.6" />
+
+              <!-- Senior Character (Betty) -->
+              <circle cx="180" cy="160" r="30" fill="#fed7aa" />
+              <path d="M150 145c10-25 50-25 60 0s0 20 0 20h-60v-20z" fill="#e2e8f0" /> <!-- Gray Hair -->
+              <path d="M150 190c-15 10-10 40-10 70h80c0-30 5-60-10-70l-30 20-30-20z" fill="#1e3a8a" />
+              <!-- Blue Dress -->
+              <!-- Walking stick -->
+              <path d="M140 210c-5-5-2-20-2-20" stroke="#78350f" stroke-width="5" stroke-linecap="round" />
+              <line x1="138" y1="210" x2="138" y2="280" stroke="#78350f" stroke-width="4" />
+
+              <!-- Delivery Assistant (Friendly professional) -->
+              <circle cx="280" cy="150" r="28" fill="#fbcfe8" />
+              <path d="M260 140c5-10 30-10 35 0v10h-35v-10z" fill="#475569" /> <!-- Cap -->
+              <path d="M250 178c-10 10-10 30-5 62h70c5-32 5-52-5-62l-30 15-30-15z" fill="#166534" />
+              <!-- Green Jacket -->
+
+              <!-- Grocery Box -->
+              <rect x="210" y="210" width="70" height="50" rx="5" fill="#d97706" />
+              <path d="M210 220h70v10h-70z" fill="#b45309" />
+              <!-- Carrot & bread popping out -->
+              <path d="M220 190l10 20h-20z" fill="#f97316" />
+              <path d="M222 185s3 3 0 10" stroke="#22c55e" stroke-width="3" />
+              <rect x="245" y="195" width="20" height="20" rx="3" fill="#fef08a" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="section-padding" aria-labelledby="how-it-works-title">
+      <div class="container">
+        <div class="section-title-wrapper fade-up-element">
+          <h2 id="how-it-works-title" class="section-title">How Golden Care Works</h2>
+          <p class="section-subtitle">We design our delivery flow around clarity and support, making ordering simple for
+            you or a caregiver.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3 fade-up-element">
+            <div class="step-card">
+              <span class="step-number" aria-hidden="true">01</span>
+              <h3>Choose Groceries</h3>
+              <p class="text-muted">Browse simple, readable grocery categories. We offer clear labels, large images, and
+                basic staples.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3 fade-up-element">
+            <div class="step-card">
+              <span class="step-number" aria-hidden="true">02</span>
+              <h3>Select Delivery</h3>
+              <p class="text-muted">Pick a convenient delivery time window. Standard or scheduled slots that match your
+                daily routines.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3 fade-up-element">
+            <div class="step-card">
+              <span class="step-number" aria-hidden="true">03</span>
+              <h3>Review & Confirm</h3>
+              <p class="text-muted">Check quantities and address details easily without cluttered checkouts or hidden
+                pricing.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3 fade-up-element">
+            <div class="step-card">
+              <span class="step-number" aria-hidden="true">04</span>
+              <h3>Track Arrival</h3>
+              <p class="text-muted">Follow your friendly driver until they arrive. Rest assured, your order is handled
+                with maximum care.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Caregiver Portal CTA Banner -->
+        <div class="row mt-5 pt-3 fade-up-element">
+          <div class="col-12">
+            <div class="glass-summary-card d-flex flex-wrap justify-content-between align-items-center gap-4">
+              <div style="max-width: 650px;">
+                <h3 class="h4 mb-2 text-primary font-headings">Are you ordering for a senior family member?</h3>
+                <p class="text-muted mb-0">Our <strong>Caregiver Portal</strong> allows you to manage recurring
+                  schedules, coordinate delivery instructions, save shopping lists, and track deliveries for different
+                  senior profiles from one account.</p>
+              </div>
+              <a href="home-2.html" class="btn-custom btn-secondary-custom">Learn About Caregiver Portal</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grocery Categories Grid -->
+    <section class="section-padding bg-light" aria-labelledby="categories-title">
+      <div class="container">
+        <div class="section-title-wrapper fade-up-element">
+          <h2 id="categories-title" class="section-title">Explore Grocery Categories</h2>
+          <p class="section-subtitle">Select a category below to start shopping. Everything is clearly separated for
+            simple, stress-free browsing.</p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <!-- Produce -->
+          <div class="col-6 col-sm-4 col-md-3 col-lg-2 fade-up-element">
+            <a href="shop.html" class="category-card">
+              <div class="category-icon-wrapper">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" />
+                </svg>
+              </div>
+              <span class="category-title">Produce</span>
+            </a>
+          </div>
+          <!-- Pantry Staples -->
+          <div class="col-6 col-sm-4 col-md-3 col-lg-2 fade-up-element">
+            <a href="shop.html" class="category-card">
+              <div class="category-icon-wrapper">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 3c-4.97 0-9 4.03-9 9 0 2.12.74 4.07 1.97 5.61L4.35 19.4c-.39.39-.39 1.02 0 1.41.39.39 1.02.39 1.41 0l1.9-1.9C9.18 19.58 10.53 20 12 20c4.97 0 9-4.03 9-9s-4.03-9-9-9zm0 15c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6zm-1-8h2v2h-2zm0-3h2v2h-2z" />
+                </svg>
+              </div>
+              <span class="category-title">Pantry</span>
+            </a>
+          </div>
+          <!-- Dairy & Eggs -->
+          <div class="col-6 col-sm-4 col-md-3 col-lg-2 fade-up-element">
+            <a href="shop.html" class="category-card">
+              <div class="category-icon-wrapper">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm-3 5a3 3 0 0 1 6 0v3H9V7z" />
+                </svg>
+              </div>
+              <span class="category-title">Dairy</span>
+            </a>
+          </div>
+          <!-- Bakery -->
+          <div class="col-6 col-sm-4 col-md-3 col-lg-2 fade-up-element">
+            <a href="shop.html" class="category-card">
+              <div class="category-icon-wrapper">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M18.06 22.99h1.66c.84 0 1.53-.64 1.63-1.47l.95-7.98c.11-.93-.61-1.74-1.54-1.74H3.25c-.93 0-1.65.81-1.54 1.74l.95 7.98c.1.83.79 1.47 1.63 1.47h1.66c.39-1.43 1.69-2.49 3.25-2.49s2.86 1.06 3.25 2.49c.39-1.43 1.69-2.49 3.25-2.49s2.86 1.06 3.25 2.49z" />
+                </svg>
+              </div>
+              <span class="category-title">Bakery</span>
+            </a>
+          </div>
+          <!-- Household Essentials -->
+          <div class="col-6 col-sm-4 col-md-3 col-lg-2 fade-up-element">
+            <a href="household-essentials.html" class="category-card">
+              <div class="category-icon-wrapper">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z" />
+                </svg>
+              </div>
+              <span class="category-title">Household</span>
+            </a>
+          </div>
+          <!-- Senior Favorites -->
+          <div class="col-6 col-sm-4 col-md-3 col-lg-2 fade-up-element">
+            <a href="senior-favorites.html" class="category-card text-success"
+              style="border-color: var(--primary) !important;">
+              <div class="category-icon-wrapper"
+                style="background-color: var(--primary) !important; color: white !important;">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+              </div>
+              <span class="category-title">Favorites</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Senior Favorites Featured Section -->
+    <section class="section-padding" aria-labelledby="favorites-title-section">
+      <div class="container">
+        <div class="section-title-wrapper fade-up-element">
+          <h2 id="favorites-title-section" class="section-title">Popular Senior Favorites</h2>
+          <p class="section-subtitle">Our most frequently requested fresh groceries and household essentials. Large text
+            and simple quantity adjustments make purchasing easy.</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Product Card 1 -->
+          <div class="col-6 col-md-6 col-xl-3 fade-up-element">
+            <div class="product-card">
+              <span class="product-badge">Staple</span>
+              <div class="product-image-wrapper">
+                <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2"
+                  style="color: #b91c1c;">
+                  <path d="M50 20c-15 0-25 15-25 35s15 25 25 25 25-5 25-25-10-35-25-35z" fill="#fecaca" />
+                  <path d="M50 20s3-5 5-8" stroke="#16a34a" stroke-width="3" />
+                  <path d="M48 10c5 0 10 5 10 5" stroke="#16a34a" stroke-width="3" />
+                </svg>
+              </div>
+              <span class="product-category">Produce</span>
+              <a href="product-details.html" class="product-name">Fresh Red Apples</a>
+              <span class="product-weight">Pack of 4 (approx. 1 lb)</span>
+              <div class="product-price-row">
+                <span class="product-price">$2.99</span>
+              </div>
+              <div class="product-actions-row">
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <span class="text-sm font-weight-bold">Quantity:</span>
+                  <div class="qty-control-wrapper" role="group" aria-label="Quantity selector">
+                    <button class="qty-btn qty-btn-minus" aria-label="Decrease quantity">-</button>
+                    <input type="text" class="qty-input" value="1" readonly aria-label="Quantity value">
+                    <button class="qty-btn qty-btn-plus" aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+                <button class="btn-custom btn-primary-custom btn-buy-now btn-card-buy" data-product-id="1"
+                  data-product-name="Fresh Red Apples" data-product-price="2.99" data-product-weight="approx. 1 lb"
+                  data-product-image="assets/images/products/product-1.svg">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 2 -->
+          <div class="col-6 col-md-6 col-xl-3 fade-up-element">
+            <div class="product-card">
+              <div class="product-image-wrapper">
+                <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2"
+                  style="color: #2563eb;">
+                  <rect x="35" y="30" width="30" height="50" rx="5" fill="#dbeafe" />
+                  <path d="M40 30h20l-5-15H45l-5 15z" fill="#3b82f6" /><text x="42" y="60" fill="#1e3a8a" font-size="12"
+                    font-weight="bold">MILK</text>
+                </svg>
+              </div>
+              <span class="product-category">Dairy & Eggs</span>
+              <a href="product-details.html" class="product-name">Whole Milk (Lactose-Free)</a>
+              <span class="product-weight">Half-Gallon Jug</span>
+              <div class="product-price-row">
+                <span class="product-price">$3.49</span>
+              </div>
+              <div class="product-actions-row">
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <span class="text-sm font-weight-bold">Quantity:</span>
+                  <div class="qty-control-wrapper" role="group" aria-label="Quantity selector">
+                    <button class="qty-btn qty-btn-minus" aria-label="Decrease quantity">-</button>
+                    <input type="text" class="qty-input" value="1" readonly aria-label="Quantity value">
+                    <button class="qty-btn qty-btn-plus" aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+                <button class="btn-custom btn-primary-custom btn-buy-now btn-card-buy" data-product-id="2"
+                  data-product-name="Whole Milk" data-product-price="3.49" data-product-weight="Half-Gallon"
+                  data-product-image="assets/images/products/product-2.svg">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 3 -->
+          <div class="col-6 col-md-6 col-xl-3 fade-up-element">
+            <div class="product-card">
+              <div class="product-image-wrapper">
+                <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2"
+                  style="color: #b45309;">
+                  <rect x="25" y="40" width="50" height="40" rx="8" fill="#fef3c7" />
+                  <path d="M25 45c5-15 45-15 50 0v5H25v-5z" fill="#f59e0b" />
+                  <line x1="35" y1="48" x2="35" y2="78" stroke="#d97706" stroke-width="2" />
+                  <line x1="50" y1="48" x2="50" y2="78" stroke="#d97706" stroke-width="2" />
+                  <line x1="65" y1="48" x2="65" y2="78" stroke="#d97706" stroke-width="2" />
+                </svg>
+              </div>
+              <span class="product-category">Bakery</span>
+              <a href="product-details.html" class="product-name">Soft Wheat Sliced Bread</a>
+              <span class="product-weight">20 oz Loaf</span>
+              <div class="product-price-row">
+                <span class="product-price">$2.49</span>
+              </div>
+              <div class="product-actions-row">
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <span class="text-sm font-weight-bold">Quantity:</span>
+                  <div class="qty-control-wrapper" role="group" aria-label="Quantity selector">
+                    <button class="qty-btn qty-btn-minus" aria-label="Decrease quantity">-</button>
+                    <input type="text" class="qty-input" value="1" readonly aria-label="Quantity value">
+                    <button class="qty-btn qty-btn-plus" aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+                <button class="btn-custom btn-primary-custom btn-buy-now btn-card-buy" data-product-id="3"
+                  data-product-name="Soft Wheat Bread" data-product-price="2.49" data-product-weight="20 oz Loaf"
+                  data-product-image="assets/images/products/product-3.svg">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 4 -->
+          <div class="col-6 col-md-6 col-xl-3 fade-up-element">
+            <div class="product-card">
+              <span class="product-badge">Staple</span>
+              <div class="product-image-wrapper">
+                <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2"
+                  style="color: #0d9488;">
+                  <ellipse cx="50" cy="50" rx="35" ry="25" fill="#ccfbf1" />
+                  <path d="M25 45c0-10 10-15 25-15s25 5 25 15" stroke="#0d9488" stroke-width="3" />
+                  <circle cx="40" cy="48" r="4" fill="#0f766e" />
+                  <circle cx="60" cy="52" r="4" fill="#0f766e" />
+                  <circle cx="50" cy="58" r="4" fill="#0f766e" />
+                </svg>
+              </div>
+              <span class="product-category">Dairy & Eggs</span>
+              <a href="product-details.html" class="product-name">Eggs Grade A Large</a>
+              <span class="product-weight">Carton of 12 Eggs</span>
+              <div class="product-price-row">
+                <span class="product-price">$2.99</span>
+              </div>
+              <div class="product-actions-row">
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <span class="text-sm font-weight-bold">Quantity:</span>
+                  <div class="qty-control-wrapper" role="group" aria-label="Quantity selector">
+                    <button class="qty-btn qty-btn-minus" aria-label="Decrease quantity">-</button>
+                    <input type="text" class="qty-input" value="1" readonly aria-label="Quantity value">
+                    <button class="qty-btn qty-btn-plus" aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+                <button class="btn-custom btn-primary-custom btn-buy-now btn-card-buy" data-product-id="7"
+                  data-product-name="Eggs Grade A Large" data-product-price="2.99" data-product-weight="Carton of 12"
+                  data-product-image="assets/images/products/product-7.svg">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust & Safety Section -->
+    <section class="section-padding bg-light" aria-labelledby="trust-title">
+      <div class="container">
+        <div class="section-title-wrapper fade-up-element">
+          <h2 id="trust-title" class="section-title">Our Trust & Safety Guarantee</h2>
+          <p class="section-subtitle">We design our entire company culture around the convenience, independence, and
+            dignity of our senior clients.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 fade-up-element">
+            <div class="card p-4 border-2 h-100" style="border-radius: var(--border-radius-md);">
+              <h3 class="h4 text-primary mb-3">Transparent Pricing & Billing</h3>
+              <p class="mb-0 text-muted">No hidden service fees, fuel surcharges, or surprising grocery markups. What
+                you see during review is exactly what you pay. We provide clear, itemized digital and paper receipts
+                inside every delivery bag.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 fade-up-element">
+            <div class="card p-4 border-2 h-100" style="border-radius: var(--border-radius-md);">
+              <h3 class="h4 text-primary mb-3">Dependable Tracking & Timelines</h3>
+              <p class="mb-0 text-muted">Keep track of exactly when your delivery driver leaves the depot and approaches
+                your house. Caregivers receive SMS alerts with coordinates so they know exactly when to expect arrival.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 fade-up-element">
+            <div class="card p-4 border-2 h-100" style="border-radius: var(--border-radius-md);">
+              <h3 class="h4 text-primary mb-3">Dignified, Professional Deliveries</h3>
+              <p class="mb-0 text-muted">Our friendly delivery professionals are trained in senior support etiquette.
+                They follow detailed delivery drop-off instructions, such as ringing bells twice, avoiding rush, or
+                leaving bags on specific outdoor benches.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 fade-up-element">
+            <div class="card p-4 border-2 h-100" style="border-radius: var(--border-radius-md);">
+              <h3 class="h4 text-primary mb-3">Privacy-Conscious Platform</h3>
+              <p class="mb-0 text-muted">We respect your absolute privacy. We collect only the vital information needed
+                to complete grocery drop-offs. No sensitive healthcare files or personal background documentation is
+                stored or requested.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section-padding" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-title-wrapper fade-up-element">
+          <h2 id="testimonials-title" class="section-title">What Families & Seniors Say</h2>
+          <p class="section-subtitle">Read stories of peace of mind and convenience from our valued senior customers and
+            caregivers.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4 fade-up-element">
+            <div class="card p-4 border-2 h-100 text-center" style="border-radius: var(--border-radius-lg);">
+              <div class="mb-3 text-warning">
+                ★★★★★
+              </div>
+              <p class="mb-3 text-muted">"Golden Care has given me back my grocery independence. I can order
+                lactose-free milk and fresh apples on this website easily using the large text size option!"</p>
+              <h3 class="h6 mb-0"><strong>Grandma Betty</strong></h3>
+              <span class="text-xs text-muted">Active Senior Customer</span>
+            </div>
+          </div>
+
+          <div class="col-md-4 fade-up-element">
+            <div class="card p-4 border-2 h-100 text-center" style="border-radius: var(--border-radius-lg);">
+              <div class="mb-3 text-warning">
+                ★★★★★
+              </div>
+              <p class="mb-3 text-muted">"Managing recurring grocery shipments for my grandfather Betty from 200 miles
+                away used to keep me up. The caregiver dashboard is simple and perfectly reliable."</p>
+              <h3 class="h6 mb-0"><strong>Susan Drake</strong></h3>
+              <span class="text-xs text-muted">Family Caregiver</span>
+            </div>
+          </div>
+
+          <div class="col-md-4 fade-up-element">
+            <div class="card p-4 border-2 h-100 text-center" style="border-radius: var(--border-radius-lg);">
+              <div class="mb-3 text-warning">
+                ★★★★★
+              </div>
+              <p class="mb-3 text-muted">"Our delivery driver, Sarah, is wonderful. She always rings the doorbell twice
+                and places the heavy bags right on my kitchen bench. Truly the best caring service."</p>
+              <h3 class="h6 mb-0"><strong>Grandfather Frank</strong></h3>
+              <span class="text-xs text-muted">Active Senior Customer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq-section" class="section-padding bg-light" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-title-wrapper fade-up-element">
+          <h2 id="faq-title" class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Simple, easy-to-understand answers regarding our senior delivery services.</p>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8 fade-up-element">
+            <div class="faq-accordion" id="accessible-faq">
+              <!-- Item 1 -->
+              <div class="faq-item">
+                <button class="faq-header" aria-expanded="false" aria-controls="faq-ans-1">
+                  <span>How can family members order groceries for a senior?</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+                <div id="faq-ans-1" class="faq-content">
+                  Family members and caregivers can sign up for a free Caregiver account, create a "Senior Profile" with
+                  specific addresses and drop-off notes, and place one-time or recurring deliveries. The senior receives
+                  the food while you manage payment and tracking.
+                </div>
+              </div>
+              <!-- Item 2 -->
+              <div class="faq-item">
+                <button class="faq-header" aria-expanded="false" aria-controls="faq-ans-2">
+                  <span>Do delivery drivers provide medical or personal care support?</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+                <div id="faq-ans-2" class="faq-content">
+                  No, our staff focus strictly on delivering grocery boxes safely to your home. While they are friendly,
+                  patient, and follow delivery instructions (like carrying bags indoors if asked), they do not provide
+                  medical support or personal eldercare services.
+                </div>
+              </div>
+              <!-- Item 3 -->
+              <div class="faq-item">
+                <button class="faq-header" aria-expanded="false" aria-controls="faq-ans-3">
+                  <span>Can I set up automatically recurring grocery lists?</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+                <div id="faq-ans-3" class="faq-content">
+                  Yes, using our Care Plan, you can configure weekly, bi-weekly, or monthly automated deliveries. You
+                  can easily pause, skip next delivery, or swap lists using the caregiver portal at any time with no
+                  penalties.
+                </div>
+              </div>
+              <!-- Item 4 -->
+              <div class="faq-item">
+                <button class="faq-header" aria-expanded="false" aria-controls="faq-ans-4">
+                  <span>What happens if an item is out of stock?</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+                <div id="faq-ans-4" class="faq-content">
+                  During checkout or inside the Senior Profile, caregivers can select backup substitutions. If no
+                  substitute is selected, we will call or text to confirm options, or issue a refund immediately if we
+                  cannot reach you.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Area & Call Out -->
+    <section class="section-padding bg-success text-white" aria-labelledby="service-area-title"
+      style="background-color: var(--primary) !important;">
+      <div class="container text-center">
+        <h2 id="service-area-title" class="h1 mb-3">Serving Seniors Across the Community</h2>
+        <p class="lead mb-4 mx-auto" style="max-width: 650px;">We currently deliver to the Springfield, Riverdale, and
+          Oak Creek metropolitan areas, including all active senior living campuses. Have a question about our delivery
+          zone?</p>
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+          <a href="contact.html" class="btn-custom btn-accent-custom">Check Your Zip Code</a>
+          <a href="tel:18005550199" class="btn-custom btn-outline-custom text-white border-white">Call
+            1-800-555-0199</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <a class="footer-logo" href="index.html">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+              <path d="M12 14c-1-1.5-3-1.5-3 .5 0 2 3 4.5 3 4.5s3-2.5 3-4.5c0-2-2-2-3-.5z" fill="currentColor"></path>
+            </svg>
+            <span>Golden Care</span>
+          </a>
+          <div class="footer-social-icons d-flex gap-3 mt-3 mb-4">
+            <a href="#" class="text-muted" aria-label="Follow us on Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                <path
+                  d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z" />
+              </svg>
+            </a>
+            <a href="#" class="text-muted" aria-label="Follow us on Twitter">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                <path
+                  d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" />
+              </svg>
+            </a>
+            <a href="#" class="text-muted" aria-label="Follow us on Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+              </svg>
+            </a>
+            <a href="#" class="text-muted" aria-label="Follow us on YouTube">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                <path
+                  d="M23.498 6.163a3.003 3.003 0 00-2.11-2.107C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.388.511a3.003 3.003 0 00-2.11 2.107C0 8.053 0 12 0 12s0 3.947.502 5.837a3.003 3.003 0 002.11 2.107c1.883.511 9.388.511 9.388.511s7.505 0 9.388-.511a3.003 3.003 0 002.11-2.107c.502-1.89.502-5.837.502-5.837s0-3.947-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+              </svg>
+            </a>
+          </div>
+          <p class="mb-1 text-sm"><strong>Phone:</strong> <a href="tel:18005550199"
+              class="text-decoration-none text-muted">1-800-555-0199</a></p>
+          <p class="mb-1 text-sm"><strong>Email:</strong> <a href="mailto:support@goldencaregroceries.com"
+              class="text-decoration-none text-muted">support@goldencaregroceries.com</a></p>
+          <p class="mb-0 text-sm"><strong>Hours:</strong> Mon - Sun, 7am - 8pm</p>
+        </div>
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <h2 class="footer-heading">Shop</h2>
+          <ul class="footer-links">
+            <li class="footer-link-item"><a href="shop.html">Fresh Produce</a></li>
+            <li class="footer-link-item"><a href="shop.html">Pantry Staples</a></li>
+            <li class="footer-link-item"><a href="shop.html">Dairy & Fresh Eggs</a></li>
+            <li class="footer-link-item"><a href="shop.html">Bakery Products</a></li>
+            <li class="footer-link-item"><a href="household-essentials.html">Household Essentials</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <h2 class="footer-heading">Customer Support</h2>
+          <ul class="footer-links">
+            <li class="footer-link-item"><a href="#how-it-works">How It Works</a></li>
+            <li class="footer-link-item"><a href="contact.html">Delivery Information</a></li>
+            <li class="footer-link-item"><a href="home-2.html#pricing-plans">Recurring Delivery Plans</a></li>
+            <li class="footer-link-item"><a href="login.html">Order Tracking</a></li>
+            <li class="footer-link-item"><a href="#faq-section">Frequently Asked Questions</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <h2 class="footer-heading">Family & Caregivers</h2>
+          <ul class="footer-links">
+            <li class="footer-link-item"><a href="login.html">Caregiver Dashboard</a></li>
+            <li class="footer-link-item"><a href="login.html">Senior Profiles</a></li>
+            <li class="footer-link-item"><a href="login.html">Saved Shopping Lists</a></li>
+            <li class="footer-link-item"><a href="login.html">Order History</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 Golden Care Groceries. All rights reserved. Designed for dignity and simplicity.</p>
+        <div class="d-flex gap-3">
+          <a href="#" class="text-muted text-decoration-none">Privacy Policy</a>
+          <a href="#" class="text-muted text-decoration-none">Terms of Service</a>
+          <a href="#" class="text-muted text-decoration-none">Accessibility Statement</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <script src="assets/js/theme-toggle.js"></script>
+  <script src="assets/js/accessibility.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/animations.js"></script>
+</body>
+
+</html>

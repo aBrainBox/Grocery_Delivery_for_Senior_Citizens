@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Shop senior-friendly staples, pre-assembled breakfast boxes, and browse previous grocery lists to repurchase essentials easily.">
+  <meta name="keywords"
+    content="senior favorites grocery, buy groceries again, breakfast box online, senior food staples">
+  <meta name="author" content="Golden Care Groceries">
+  <title>Senior Favorites - Golden Care Groceries</title>
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+
+<body>
+
+  <!-- Skip-to-content Link for Keyboard Users -->
+  <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+  <!-- Header / Navbar -->
+  <nav class="navbar navbar-expand-xl navbar-custom" aria-label="Main Navigation">
+    <div class="container">
+      <a class="navbar-brand-custom" href="index.html">
+        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <path d="M16 10a4 4 0 0 1-8 0"></path>
+          <path d="M12 14c-1-1.5-3-1.5-3 .5 0 2 3 4.5 3 4.5s3-2.5 3-4.5c0-2-2-2-3-.5z" fill="currentColor"></path>
+        </svg>
+        <span>Golden Care</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" id="mobile-menu-toggle" aria-controls="navbar-nav-container"
+        aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbar-nav-container">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item dropdown-custom">
+            <a class="nav-link-custom dropdown-toggle" href="#" id="homeDropdown" role="button" aria-haspopup="true"
+              aria-expanded="false">Home</a>
+            <div class="dropdown-menu-custom" aria-labelledby="homeDropdown">
+              <a class="dropdown-item-custom" href="index.html">Home - Senior Focus</a>
+              <a class="dropdown-item-custom" href="home-2.html">Home 2 - Caregiver Focus</a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom" href="shop.html">Shop</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom active" href="senior-favorites.html">Senior Favorites</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom" href="blog.html">Blog</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom" href="dashboard.html">Dashboard</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom" href="contact.html">Contact</a>
+          </li>
+
+          <!-- Action buttons grouped horizontally on mobile -->
+          <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+            <div class="d-flex align-items-center gap-2 flex-wrap navbar-actions-group">
+              <a href="cart.html"
+                class="nav-link-custom icon-only position-relative d-flex align-items-center justify-content-center border rounded"
+                style="border-color: var(--border) !important; width: 44px; height: 44px; padding: 0;"
+                aria-label="Shopping Cart">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                  stroke="currentColor" style="width: 20px; height: 20px;" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M15.75 10.5V6a3.75 3.75 0 1,0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0,1-1.12-1.243l1.264-12A1.125 1.125 0 0,1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 1,1-.75 0 .375.375 0 0,1 .75 0zm7.5 0a.375.375 0 1,1-.75 0 .375.375 0 0,1 .75 0z" />
+                </svg>
+                <span
+                  class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count-badge"
+                  style="display: none; font-size: 0.8rem;">0</span>
+              </a>
+              <button id="theme-toggle-btn-nav"
+                class="btn btn-outline-custom d-flex align-items-center justify-content-center p-2"
+                aria-label="Toggle dark mode" style="width: 44px; height: 44px; border-radius: 50%;">
+                <svg class="theme-icon-dark" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                  stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px;" aria-hidden="true">
+                  <path
+                    d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998z" />
+                </svg>
+                <svg class="theme-icon-light" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                  stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px; display: none;"
+                  aria-hidden="true">
+                  <path
+                    d="M12 3v2.25m0 13.5V21M4.95 4.95l1.59 1.59m10.91 10.91l1.59 1.59M3 12h2.25m13.5 0H21M4.95 19.05l1.59-1.59m10.91-10.91l1.59-1.59M12 8.25a3.75 3.75 0 1,0 0 7.5 3.75 0 0,0 0-7.5z" />
+                </svg>
+              </button>
+              <button id="a11y-rtl-btn-nav"
+                class="btn btn-outline-custom d-flex align-items-center justify-content-center p-2 font-weight-bold"
+                aria-label="Toggle right-to-left layout"
+                style="width: 44px; height: 44px; border-radius: 50%; font-size: 0.85rem;">
+                RTL
+              </button>
+              <a href="signup.html" class="btn-custom btn-primary-custom"
+                style="padding: 8px 20px; min-height: var(--touch-target-min); margin-top: 0 !important;">Sign Up</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content Anchor -->
+  <main id="main-content">
+    <div class="container py-5">
+      <!-- Page Header -->
+      <div class="section-title-wrapper text-center mb-5">
+        <h1 class="h2 text-primary font-headings">Senior Favorites</h1>
+        <p class="lead text-muted mb-0 mx-auto" style="max-width: 600px;">Our most popular groceries and pre-assembled
+          staple lists for single-click checkout additions.</p>
+      </div>
+
+      <!-- Pre-assembled Combos Section -->
+      <section class="mb-5" aria-labelledby="combos-title">
+        <h2 id="combos-title" class="h3 text-primary mb-4">Staple Grocery Combos</h2>
+        <div class="row g-4 justify-content-center">
+          <!-- Combo Box 1 -->
+          <div class="col-6 col-md-6 col-xl-4">
+            <div class="card p-4 border-2 h-100 bg-light" style="border-radius: var(--border-radius-lg);">
+              <div class="d-flex justify-content-between align-items-start mb-3 flex-wrap gap-2">
+                <div>
+                  <h3 class="h4 text-success mb-1">Weekly Breakfast Essentials</h3>
+                  <p class="text-muted mb-0" style="font-size: 0.95rem;">Rolled oats, whole milk, and sweet bananas.</p>
+                </div>
+                <span class="badge bg-primary text-white px-3 py-2">$9.67</span>
+              </div>
+              <ul class="list-unstyled ps-2 mb-4">
+                <li class="py-1 border-bottom">1x Rolled Oats Tub ($4.29)</li>
+                <li class="py-1 border-bottom">1x Whole Milk Half-Gallon ($3.49)</li>
+                <li class="py-1">1x Fresh Bananas Bunch ($1.89)</li>
+              </ul>
+              <button class="btn-custom btn-primary-custom w-100 mt-auto btn-add-combo" data-combo-type="breakfast">
+                Add Entire Box to Cart ($9.67)
+              </button>
+            </div>
+          </div>
+
+          <!-- Combo Box 2 -->
+          <div class="col-6 col-md-6 col-xl-4">
+            <div class="card p-4 border-2 h-100 bg-light" style="border-radius: var(--border-radius-lg);">
+              <div class="d-flex justify-content-between align-items-start mb-3 flex-wrap gap-2">
+                <div>
+                  <h3 class="h4 text-success mb-1">Healthy Produce Bundle</h3>
+                  <p class="text-muted mb-0" style="font-size: 0.95rem;">Fresh spinach pack, red apples, and bananas.
+                  </p>
+                </div>
+                <span class="badge bg-primary text-white px-3 py-2">$8.17</span>
+              </div>
+              <ul class="list-unstyled ps-2 mb-4">
+                <li class="py-1 border-bottom">1x Organic Spinach 10oz ($3.29)</li>
+                <li class="py-1 border-bottom">1x Fresh Red Apples 1lb ($2.99)</li>
+                <li class="py-1">1x Fresh Bananas Bunch ($1.89)</li>
+              </ul>
+              <button class="btn-custom btn-primary-custom w-100 mt-auto btn-add-combo" data-combo-type="produce">
+                Add Entire Bundle to Cart ($8.17)
+              </button>
+            </div>
+          </div>
+
+          <!-- Combo Box 3 -->
+          <div class="col-6 col-md-6 col-xl-4">
+            <div class="card p-4 border-2 h-100 bg-light" style="border-radius: var(--border-radius-lg);">
+              <div class="d-flex justify-content-between align-items-start mb-3 flex-wrap gap-2">
+                <div>
+                  <h3 class="h4 text-success mb-1">Easy Dinner Essentials Box</h3>
+                  <p class="text-muted mb-0" style="font-size: 0.95rem;">Lactose-free milk, sliced wheat bread, and
+                    Grade A eggs.</p>
+                </div>
+                <span class="badge bg-primary text-white px-3 py-2">$8.97</span>
+              </div>
+              <ul class="list-unstyled ps-2 mb-4">
+                <li class="py-1 border-bottom">1x Eggs Grade A Large ($2.99)</li>
+                <li class="py-1 border-bottom">1x Soft Wheat Bread Loaf ($2.49)</li>
+                <li class="py-1">1x Whole Milk Lactose-Free ($3.49)</li>
+              </ul>
+              <button class="btn-custom btn-primary-custom w-100 mt-auto btn-add-combo" data-combo-type="dinner">
+                Add Entire Box to Cart ($8.97)
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Buy Again Grid -->
+      <section aria-labelledby="buy-again-title">
+        <h2 id="buy-again-title" class="h3 text-primary mb-4">Buy Again (Previous Purchases)</h2>
+        <div class="row g-4">
+          <!-- Milk -->
+          <div class="col-6 col-md-6 col-xl-3">
+            <div class="product-card">
+              <div class="product-image-wrapper">
+                <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2"
+                  style="color: #2563eb;">
+                  <rect x="35" y="30" width="30" height="50" rx="5" fill="#dbeafe" />
+                  <path d="M40 30h20l-5-15H45l-5 15z" fill="#3b82f6" /><text x="42" y="60" fill="#1e3a8a" font-size="12"
+                    font-weight="bold">MILK</text>
+                </svg>
+              </div>
+              <span class="product-category">Dairy & Eggs</span>
+              <h3 class="h5 product-name">Whole Milk (Lactose-Free)</h3>
+              <span class="product-weight">Half-Gallon Jug</span>
+              <div class="product-price-row">
+                <span class="product-price">$3.49</span>
+              </div>
+              <div class="product-actions-row">
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <span class="text-sm font-weight-bold">Quantity:</span>
+                  <div class="qty-control-wrapper" role="group" aria-label="Quantity selector">
+                    <button class="qty-btn qty-btn-minus" aria-label="Decrease quantity">-</button>
+                    <input type="text" class="qty-input" value="1" readonly aria-label="Quantity select">
+                    <button class="qty-btn qty-btn-plus" aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+                <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="2"
+                  data-product-name="Whole Milk" data-product-price="3.49" data-product-weight="Half-Gallon"
+                  data-product-image="assets/images/products/product-2.svg">
+                  Buy Again
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Oats -->
+          <div class="col-6 col-md-6 col-xl-3">
+            <div class="product-card">
+              <div class="product-image-wrapper">
+                <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2"
+                  style="color: #4f46e5;">
+                  <rect x="30" y="25" width="40" height="60" rx="5" fill="#e0e7ff" />
+                  <line x1="30" y1="45" x2="70" y2="45" stroke="#4f46e5" stroke-width="2" /><text x="35" y="60"
+                    fill="#312e81" font-size="12" font-weight="bold">OATS</text>
+                </svg>
+              </div>
+              <span class="product-category">Pantry Staples</span>
+              <h3 class="h5 product-name">Rolled Oats Oatmeal</h3>
+              <span class="product-weight">18 oz Tub</span>
+              <div class="product-price-row">
+                <span class="product-price">$4.29</span>
+              </div>
+              <div class="product-actions-row">
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <span class="text-sm font-weight-bold">Quantity:</span>
+                  <div class="qty-control-wrapper" role="group" aria-label="Quantity selector">
+                    <button class="qty-btn qty-btn-minus" aria-label="Decrease quantity">-</button>
+                    <input type="text" class="qty-input" value="1" readonly aria-label="Quantity select">
+                    <button class="qty-btn qty-btn-plus" aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+                <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="4"
+                  data-product-name="Rolled Oats Oats" data-product-price="4.29" data-product-weight="18 oz Tub"
+                  data-product-image="assets/images/products/product-4.svg">
+                  Buy Again
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bread -->
+          <div class="col-6 col-md-6 col-xl-3">
+            <div class="product-card">
+              <div class="product-image-wrapper">
+                <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2"
+                  style="color: #b45309;">
+                  <rect x="25" y="40" width="50" height="40" rx="8" fill="#fef3c7" />
+                  <path d="M25 45c5-15 45-15 50 0v5H25v-5z" fill="#f59e0b" />
+                  <line x1="35" y1="48" x2="35" y2="78" stroke="#d97706" stroke-width="2" />
+                  <line x1="50" y1="48" x2="50" y2="78" stroke="#d97706" stroke-width="2" />
+                  <line x1="65" y1="48" x2="65" y2="78" stroke="#d97706" stroke-width="2" />
+                </svg>
+              </div>
+              <span class="product-category">Bakery</span>
+              <h3 class="h5 product-name">Soft Wheat Sliced Bread</h3>
+              <span class="product-weight">20 oz Loaf</span>
+              <div class="product-price-row">
+                <span class="product-price">$2.49</span>
+              </div>
+              <div class="product-actions-row">
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <span class="text-sm font-weight-bold">Quantity:</span>
+                  <div class="qty-control-wrapper" role="group" aria-label="Quantity selector">
+                    <button class="qty-btn qty-btn-minus" aria-label="Decrease quantity">-</button>
+                    <input type="text" class="qty-input" value="1" readonly aria-label="Quantity select">
+                    <button class="qty-btn qty-btn-plus" aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+                <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="3"
+                  data-product-name="Soft Wheat Bread" data-product-price="2.49" data-product-weight="20 oz Loaf"
+                  data-product-image="assets/images/products/product-3.svg">
+                  Buy Again
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Eggs -->
+          <div class="col-6 col-md-6 col-xl-3">
+            <div class="product-card">
+              <div class="product-image-wrapper">
+                <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2"
+                  style="color: #0d9488;">
+                  <ellipse cx="50" cy="50" rx="35" ry="25" fill="#ccfbf1" />
+                  <path d="M25 45c0-10 10-15 25-15s25 5 25 15" stroke="#0d9488" stroke-width="3" />
+                  <circle cx="40" cy="48" r="4" fill="#0f766e" />
+                  <circle cx="60" cy="52" r="4" fill="#0f766e" />
+                  <circle cx="50" cy="58" r="4" fill="#0f766e" />
+                </svg>
+              </div>
+              <span class="product-category">Dairy & Eggs</span>
+              <h3 class="h5 product-name">Eggs Grade A Large</h3>
+              <span class="product-weight">Carton of 12 Eggs</span>
+              <div class="product-price-row">
+                <span class="product-price">$2.99</span>
+              </div>
+              <div class="product-actions-row">
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <span class="text-sm font-weight-bold">Quantity:</span>
+                  <div class="qty-control-wrapper" role="group" aria-label="Quantity selector">
+                    <button class="qty-btn qty-btn-minus" aria-label="Decrease quantity">-</button>
+                    <input type="text" class="qty-input" value="1" readonly aria-label="Quantity select">
+                    <button class="qty-btn qty-btn-plus" aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+                <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="7"
+                  data-product-name="Eggs Grade A Large" data-product-price="2.99" data-product-weight="Carton of 12"
+                  data-product-image="assets/images/products/product-7.svg">
+                  Buy Again
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <a class="footer-logo" href="index.html">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+              <path d="M12 14c-1-1.5-3-1.5-3 .5 0 2 3 4.5 3 4.5s3-2.5 3-4.5c0-2-2-2-3-.5z" fill="currentColor"></path>
+            </svg>
+            <span>Golden Care</span>
+          </a>
+          <div class="footer-social-icons d-flex gap-3 mt-3 mb-4">
+            <a href="#" class="text-muted" aria-label="Follow us on Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                <path
+                  d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z" />
+              </svg>
+            </a>
+            <a href="#" class="text-muted" aria-label="Follow us on Twitter">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                <path
+                  d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" />
+              </svg>
+            </a>
+            <a href="#" class="text-muted" aria-label="Follow us on Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+              </svg>
+            </a>
+            <a href="#" class="text-muted" aria-label="Follow us on YouTube">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                <path
+                  d="M23.498 6.163a3.003 3.003 0 00-2.11-2.107C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.388.511a3.003 3.003 0 00-2.11 2.107C0 8.053 0 12 0 12s0 3.947.502 5.837a3.003 3.003 0 002.11 2.107c1.883.511 9.388.511 9.388.511s7.505 0 9.388-.511a3.003 3.003 0 002.11-2.107c.502-1.89.502-5.837.502-5.837s0-3.947-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+              </svg>
+            </a>
+          </div>
+          <p class="mb-1 text-sm"><strong>Phone:</strong> <a href="tel:18005550199"
+              class="text-decoration-none text-muted">1-800-555-0199</a></p>
+          <p class="mb-1 text-sm"><strong>Email:</strong> <a href="mailto:support@goldencaregroceries.com"
+              class="text-decoration-none text-muted">support@goldencaregroceries.com</a></p>
+          <p class="mb-0 text-sm"><strong>Hours:</strong> Mon - Sun, 7am - 8pm</p>
+        </div>
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <h2 class="footer-heading">Shop</h2>
+          <ul class="footer-links">
+            <li class="footer-link-item"><a href="shop.html">Fresh Produce</a></li>
+            <li class="footer-link-item"><a href="shop.html">Pantry Staples</a></li>
+            <li class="footer-link-item"><a href="shop.html">Dairy & Fresh Eggs</a></li>
+            <li class="footer-link-item"><a href="shop.html">Bakery Products</a></li>
+            <li class="footer-link-item"><a href="household-essentials.html">Household Essentials</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <h2 class="footer-heading">Customer Support</h2>
+          <ul class="footer-links">
+            <li class="footer-link-item"><a href="index.html#how-it-works">How It Works</a></li>
+            <li class="footer-link-item"><a href="contact.html">Delivery Information</a></li>
+            <li class="footer-link-item"><a href="home-2.html#pricing-plans">Recurring Delivery Plans</a></li>
+            <li class="footer-link-item"><a href="login.html">Order Tracking</a></li>
+            <li class="footer-link-item"><a href="index.html#faq-section">Frequently Asked Questions</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <h2 class="footer-heading">Family & Caregivers</h2>
+          <ul class="footer-links">
+            <li class="footer-link-item"><a href="login.html">Caregiver Dashboard</a></li>
+            <li class="footer-link-item"><a href="login.html">Senior Profiles</a></li>
+            <li class="footer-link-item"><a href="login.html">Saved Shopping Lists</a></li>
+            <li class="footer-link-item"><a href="login.html">Order History</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 Golden Care Groceries. All rights reserved. Designed for dignity and simplicity.</p>
+        <div class="d-flex gap-3">
+          <a href="#" class="text-muted text-decoration-none">Privacy Policy</a>
+          <a href="#" class="text-muted text-decoration-none">Terms of Service</a>
+          <a href="#" class="text-muted text-decoration-none">Accessibility Statement</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <script src="assets/js/theme-toggle.js"></script>
+  <script src="assets/js/accessibility.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/animations.js"></script>
+
+  <!-- Custom script to handle combo boxes click addition -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const comboBtns = document.querySelectorAll('.btn-add-combo');
+      comboBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const type = btn.getAttribute('data-combo-type');
+          if (window.SeniorGrocery) {
+            if (type === 'breakfast') {
+              window.SeniorGrocery.addToCart({ id: '4', name: 'Rolled Oats Oats', price: 4.29, weight: '18 oz Tub', image: 'assets/images/products/product-4.svg' }, 1);
+              window.SeniorGrocery.addToCart({ id: '2', name: 'Whole Milk', price: 3.49, weight: 'Half-Gallon', image: 'assets/images/products/product-2.svg' }, 1);
+              window.SeniorGrocery.addToCart({ id: '8', name: 'Sweet Bananas', price: 1.89, weight: 'Bunch of 5', image: 'assets/images/products/product-8.svg' }, 1);
+              window.SeniorGrocery.showToast('Added Breakfast Essentials Box to your Cart!', 'success');
+            } else if (type === 'produce') {
+              window.SeniorGrocery.addToCart({ id: '6', name: 'Organic Spinach', price: 3.29, weight: '10 oz Bag', image: 'assets/images/products/product-6.svg' }, 1);
+              window.SeniorGrocery.addToCart({ id: '1', name: 'Fresh Red Apples', price: 2.99, weight: 'approx. 1 lb', image: 'assets/images/products/product-1.svg' }, 1);
+              window.SeniorGrocery.addToCart({ id: '8', name: 'Sweet Bananas', price: 1.89, weight: 'Bunch of 5', image: 'assets/images/products/product-8.svg' }, 1);
+              window.SeniorGrocery.showToast('Added Healthy Produce Bundle to your Cart!', 'success');
+            } else if (type === 'dinner') {
+              window.SeniorGrocery.addToCart({ id: '7', name: 'Eggs Grade A Large', price: 2.99, weight: 'Carton of 12', image: 'assets/images/products/product-7.svg' }, 1);
+              window.SeniorGrocery.addToCart({ id: '3', name: 'Soft Wheat Bread', price: 2.49, weight: '20 oz Loaf', image: 'assets/images/products/product-3.svg' }, 1);
+              window.SeniorGrocery.addToCart({ id: '2', name: 'Whole Milk', price: 3.49, weight: 'Half-Gallon', image: 'assets/images/products/product-2.svg' }, 1);
+              window.SeniorGrocery.showToast('Added Easy Dinner Essentials Box to your Cart!', 'success');
+            }
+          }
+        });
+      });
+    });
+  </script>
+</body>
+
+</html>

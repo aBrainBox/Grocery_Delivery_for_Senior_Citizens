@@ -1,0 +1,361 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manage your grocery shopping cart. Review, adjust quantities, select delivery methods, and proceed to checkout.">
+  <meta name="keywords" content="grocery cart, order review, checkout grocery, caregiver checkout portal">
+  <meta name="author" content="Golden Care Groceries">
+  <title>Your Grocery Cart - Golden Care Groceries</title>
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+
+  <!-- Skip-to-content Link for Keyboard Users -->
+  <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+  <!-- Header / Navbar -->
+  <nav class="navbar navbar-expand-xl navbar-custom" aria-label="Main Navigation">
+    <div class="container">
+      <a class="navbar-brand-custom" href="index.html">
+        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M12 14c-1-1.5-3-1.5-3 .5 0 2 3 4.5 3 4.5s3-2.5 3-4.5c0-2-2-2-3-.5z" fill="currentColor"></path></svg>
+        <span>Golden Care</span>
+      </a>
+      
+      <button class="navbar-toggler" type="button" id="mobile-menu-toggle" aria-controls="navbar-nav-container" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbar-nav-container">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item dropdown-custom">
+            <a class="nav-link-custom dropdown-toggle" href="#" id="homeDropdown" role="button" aria-haspopup="true" aria-expanded="false">Home</a>
+            <div class="dropdown-menu-custom" aria-labelledby="homeDropdown">
+              <a class="dropdown-item-custom" href="index.html">Home - Senior Focus</a>
+              <a class="dropdown-item-custom" href="home-2.html">Home 2 - Caregiver Focus</a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom" href="shop.html">Shop</a>
+          </li>
+                    <li class="nav-item">
+            <a class="nav-link-custom" href="senior-favorites.html">Senior Favorites</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom" href="blog.html">Blog</a>
+          </li>
+                    <li class="nav-item">
+            <a class="nav-link-custom" href="dashboard.html">Dashboard</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom" href="contact.html">Contact</a>
+          </li>
+          
+                    <!-- Action buttons grouped horizontally on mobile -->
+          <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+            <div class="d-flex align-items-center gap-2 flex-wrap navbar-actions-group">
+              <a href="cart.html" class="nav-link-custom icon-only position-relative d-flex align-items-center justify-content-center border rounded" style="border-color: var(--border) !important; width: 44px; height: 44px; padding: 0;" aria-label="Shopping Cart">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px;" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1,0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0,1-1.12-1.243l1.264-12A1.125 1.125 0 0,1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 1,1-.75 0 .375.375 0 0,1 .75 0zm7.5 0a.375.375 0 1,1-.75 0 .375.375 0 0,1 .75 0z" /></svg>
+                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count-badge" style="display: none; font-size: 0.8rem;">0</span>
+              </a>
+              <button id="theme-toggle-btn-nav" class="btn btn-outline-custom d-flex align-items-center justify-content-center p-2" aria-label="Toggle dark mode" style="width: 44px; height: 44px; border-radius: 50%;">
+                <svg class="theme-icon-dark" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px;" aria-hidden="true"><path d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998z" /></svg>
+                <svg class="theme-icon-light" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px; display: none;" aria-hidden="true"><path d="M12 3v2.25m0 13.5V21M4.95 4.95l1.59 1.59m10.91 10.91l1.59 1.59M3 12h2.25m13.5 0H21M4.95 19.05l1.59-1.59m10.91-10.91l1.59-1.59M12 8.25a3.75 3.75 0 1,0 0 7.5 3.75 0 0,0 0-7.5z" /></svg>
+              </button>
+              <button id="a11y-rtl-btn-nav" class="btn btn-outline-custom d-flex align-items-center justify-content-center p-2 font-weight-bold" aria-label="Toggle right-to-left layout" style="width: 44px; height: 44px; border-radius: 50%; font-size: 0.85rem;">
+                RTL
+              </button>
+              <a href="signup.html" class="btn-custom btn-primary-custom" style="padding: 8px 20px; min-height: var(--touch-target-min); margin-top: 0 !important;">Sign Up</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content Anchor -->
+  <main id="main-content">
+    <div class="container py-5">
+      <h1 class="h2 text-primary font-headings mb-4">Your Shopping Cart</h1>
+
+      <div id="cart-content-wrapper" class="row">
+        <!-- Products Table Column -->
+        <div class="col-lg-8 mb-4">
+          <div class="table-responsive">
+            <table class="cart-table">
+              <thead>
+                <tr>
+                  <th scope="col" class="ps-3">Item Description</th>
+                  <th scope="col">Price</th>
+                  <th scope="col" class="text-center">Quantity</th>
+                  <th scope="col">Total</th>
+                  <th scope="col" class="pe-3"><span class="visually-hidden">Actions</span></th>
+                </tr>
+              </thead>
+              <tbody id="cart-table-body">
+                <!-- Cart rows generated dynamically -->
+              </tbody>
+            </table>
+          </div>
+          
+          <div class="d-flex justify-content-between mt-3 flex-wrap gap-2">
+            <a href="shop.html" class="btn btn-outline-secondary font-weight-bold py-2 px-4" style="border-radius: var(--border-radius-sm);">
+              Continue Shopping
+            </a>
+            <button id="btn-clear-cart" class="btn btn-outline-danger font-weight-bold py-2 px-4" style="border-radius: var(--border-radius-sm);">
+              Clear Entire Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Checkout Summary Column -->
+        <div class="col-lg-4">
+          <div class="card p-4 border-2 shadow-sm" style="border-radius: var(--border-radius-md);">
+            <h2 class="h4 text-primary mb-4">Order Summary</h2>
+            
+            <div class="d-flex justify-content-between py-2 border-bottom">
+              <span class="text-muted">Subtotal:</span>
+              <span id="summary-subtotal" class="font-weight-bold">$0.00</span>
+            </div>
+            
+            <div class="d-flex justify-content-between py-2 border-bottom">
+              <span class="text-muted">Standard Delivery:</span>
+              <span id="summary-delivery" class="font-weight-bold">$4.99</span>
+            </div>
+            
+            <div class="d-flex justify-content-between py-2 border-bottom">
+              <span class="text-muted">Estimated Tax (5%):</span>
+              <span id="summary-tax" class="font-weight-bold">$0.00</span>
+            </div>
+
+            <div class="d-flex justify-content-between py-3 mb-4">
+              <span class="h5 mb-0 font-weight-bold">Estimated Total:</span>
+              <span id="summary-total" class="h4 mb-0 text-success font-weight-bold">$0.00</span>
+            </div>
+
+            <!-- Proceed CTA -->
+            <a href="checkout.html" class="btn-custom btn-primary-custom w-100 py-3 text-center">
+              Proceed to Checkout
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Empty Cart State -->
+      <div id="cart-empty-state" class="text-center py-5" style="display: none;">
+        <svg viewBox="0 0 24 24" width="80" height="80" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--text-muted); margin-bottom: 24px;"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+        <h2 class="h3 mb-3 text-muted">Your Cart is Empty</h2>
+        <p class="lead mb-4 text-muted">You haven't added any groceries to your cart yet.</p>
+        <a href="shop.html" class="btn-custom btn-primary-custom px-5 py-3">Start Browsing Groceries</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <a class="footer-logo" href="index.html">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M12 14c-1-1.5-3-1.5-3 .5 0 2 3 4.5 3 4.5s3-2.5 3-4.5c0-2-2-2-3-.5z" fill="currentColor"></path></svg>
+            <span>Golden Care</span>
+          </a>
+          <div class="footer-social-icons d-flex gap-3 mt-3 mb-4">
+            <a href="#" class="text-muted" aria-label="Follow us on Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"/></svg>
+            </a>
+            <a href="#" class="text-muted" aria-label="Follow us on Twitter">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+            </a>
+            <a href="#" class="text-muted" aria-label="Follow us on Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="#" class="text-muted" aria-label="Follow us on YouTube">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M23.498 6.163a3.003 3.003 0 00-2.11-2.107C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.388.511a3.003 3.003 0 00-2.11 2.107C0 8.053 0 12 0 12s0 3.947.502 5.837a3.003 3.003 0 002.11 2.107c1.883.511 9.388.511 9.388.511s7.505 0 9.388-.511a3.003 3.003 0 002.11-2.107c.502-1.89.502-5.837.502-5.837s0-3.947-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </div>
+          <p class="mb-1 text-sm"><strong>Phone:</strong> <a href="tel:18005550199" class="text-decoration-none text-muted">1-800-555-0199</a></p>
+          <p class="mb-1 text-sm"><strong>Email:</strong> <a href="mailto:support@goldencaregroceries.com" class="text-decoration-none text-muted">support@goldencaregroceries.com</a></p>
+          <p class="mb-0 text-sm"><strong>Hours:</strong> Mon - Sun, 7am - 8pm</p>
+        </div>
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <h2 class="footer-heading">Shop</h2>
+          <ul class="footer-links">
+            <li class="footer-link-item"><a href="shop.html">Fresh Produce</a></li>
+            <li class="footer-link-item"><a href="shop.html">Pantry Staples</a></li>
+            <li class="footer-link-item"><a href="shop.html">Dairy & Fresh Eggs</a></li>
+            <li class="footer-link-item"><a href="shop.html">Bakery Products</a></li>
+            <li class="footer-link-item"><a href="household-essentials.html">Household Essentials</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <h2 class="footer-heading">Customer Support</h2>
+          <ul class="footer-links">
+            <li class="footer-link-item"><a href="index.html#how-it-works">How It Works</a></li>
+            <li class="footer-link-item"><a href="contact.html">Delivery Information</a></li>
+            <li class="footer-link-item"><a href="home-2.html#pricing-plans">Recurring Delivery Plans</a></li>
+            <li class="footer-link-item"><a href="login.html">Order Tracking</a></li>
+            <li class="footer-link-item"><a href="index.html#faq-section">Frequently Asked Questions</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <h2 class="footer-heading">Family & Caregivers</h2>
+          <ul class="footer-links">
+            <li class="footer-link-item"><a href="login.html">Caregiver Dashboard</a></li>
+            <li class="footer-link-item"><a href="login.html">Senior Profiles</a></li>
+            <li class="footer-link-item"><a href="login.html">Saved Shopping Lists</a></li>
+            <li class="footer-link-item"><a href="login.html">Order History</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 Golden Care Groceries. All rights reserved. Designed for dignity and simplicity.</p>
+        <div class="d-flex gap-3">
+          <a href="#" class="text-muted text-decoration-none">Privacy Policy</a>
+          <a href="#" class="text-muted text-decoration-none">Terms of Service</a>
+          <a href="#" class="text-muted text-decoration-none">Accessibility Statement</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  
+  <script src="assets/js/theme-toggle.js"></script>
+  <script src="assets/js/accessibility.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/animations.js"></script>
+
+  <!-- Cart DOM Renderer Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const tbody = document.getElementById('cart-table-body');
+      const contentWrapper = document.getElementById('cart-content-wrapper');
+      const emptyState = document.getElementById('cart-empty-state');
+      
+      const subtotalEl = document.getElementById('summary-subtotal');
+      const deliveryEl = document.getElementById('summary-delivery');
+      const taxEl = document.getElementById('summary-tax');
+      const totalEl = document.getElementById('summary-total');
+      const clearBtn = document.getElementById('btn-clear-cart');
+
+      function renderCart() {
+        if (!window.SeniorGrocery) return;
+        const cart = window.SeniorGrocery.getCart();
+        
+        if (cart.length === 0) {
+          contentWrapper.style.display = 'none';
+          emptyState.style.display = 'block';
+          return;
+        }
+
+        contentWrapper.style.display = 'flex';
+        emptyState.style.display = 'none';
+        
+        tbody.innerHTML = '';
+        let subtotal = 0;
+
+        cart.forEach(item => {
+          const rowTotal = item.price * item.quantity;
+          subtotal += rowTotal;
+
+          const tr = document.createElement('tr');
+          tr.className = 'cart-table-row';
+          tr.setAttribute('data-id', item.id);
+          tr.innerHTML = `
+            <td>
+              <div class="cart-product-info">
+                <div class="cart-product-img">
+                  <!-- Load product SVG based on name matching or fallback -->
+                  <svg viewBox="0 0 100 100" stroke="currentColor" stroke-width="2" style="width: 44px; height: 44px;"><circle cx="50" cy="50" r="30" fill="var(--background)"/></svg>
+                </div>
+                <div>
+                  <h3 class="cart-product-title">${item.name}</h3>
+                  <span class="text-sm text-muted">${item.weight}</span>
+                </div>
+              </div>
+            </td>
+            <td>
+              <span class="font-weight-bold">$${item.price.toFixed(2)}</span>
+            </td>
+            <td>
+              <div class="d-flex justify-content-center">
+                <div class="qty-control-wrapper" style="height: 38px;">
+                  <button class="qty-btn qty-btn-minus" aria-label="Decrease quantity">-</button>
+                  <input type="text" class="qty-input" value="${item.quantity}" readonly aria-label="Quantity value">
+                  <button class="qty-btn qty-btn-plus" aria-label="Increase quantity">+</button>
+                </div>
+              </div>
+            </td>
+            <td>
+              <span class="font-weight-bold text-success">$${rowTotal.toFixed(2)}</span>
+            </td>
+            <td class="pe-3 text-end">
+              <button class="btn btn-sm btn-outline-danger btn-remove-item" aria-label="Remove ${item.name} from cart">
+                Remove
+              </button>
+            </td>
+          `;
+          tbody.appendChild(tr);
+        });
+
+        // Calculations
+        const deliveryCharge = 4.99;
+        const taxRate = 0.05;
+        const taxVal = subtotal * taxRate;
+        const totalVal = subtotal + deliveryCharge + taxVal;
+
+        subtotalEl.textContent = `$${subtotal.toFixed(2)}`;
+        deliveryEl.textContent = `$${deliveryCharge.toFixed(2)}`;
+        taxEl.textContent = `$${taxVal.toFixed(2)}`;
+        totalEl.textContent = `$${totalVal.toFixed(2)}`;
+      }
+
+      // Event listener delegation for quantity adjustment & removal inside cart table
+      if (tbody) {
+        tbody.addEventListener('change', (e) => {
+          const row = e.target.closest('.cart-table-row');
+          if (!row) return;
+          const id = row.getAttribute('data-id');
+          const input = row.querySelector('.qty-input');
+          if (input && window.SeniorGrocery) {
+            const quantity = parseInt(input.value) || 1;
+            window.SeniorGrocery.updateQuantity(id, quantity);
+            renderCart();
+          }
+        });
+
+        tbody.addEventListener('click', (e) => {
+          const removeBtn = e.target.closest('.btn-remove-item');
+          if (!removeBtn) return;
+          const row = e.target.closest('.cart-table-row');
+          if (row && window.SeniorGrocery) {
+            const id = row.getAttribute('data-id');
+            window.SeniorGrocery.removeFromCart(id);
+            renderCart();
+          }
+        });
+      }
+
+      if (clearBtn) {
+        clearBtn.addEventListener('click', () => {
+          if (confirm('Are you sure you want to remove all items from your cart?')) {
+            window.SeniorGrocery.clearCart();
+            renderCart();
+          }
+        });
+      }
+
+      renderCart();
+    });
+  </script>
+</body>
+</html>

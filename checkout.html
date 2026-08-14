@@ -1,0 +1,541 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Simple, secure checkout process for seniors and caregivers. Schedule delivery windows, review items, and confirm payment options.">
+  <meta name="keywords" content="grocery checkout, order senior delivery, scheduled delivery checkout, accessible payment">
+  <meta name="author" content="Golden Care Groceries">
+  <title>Accessible Checkout - Golden Care Groceries</title>
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+
+  <!-- Skip-to-content Link for Keyboard Users -->
+  <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+  <!-- Header / Navbar -->
+  <nav class="navbar navbar-expand-xl navbar-custom" aria-label="Main Navigation">
+    <div class="container">
+      <a class="navbar-brand-custom" href="index.html">
+        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M12 14c-1-1.5-3-1.5-3 .5 0 2 3 4.5 3 4.5s3-2.5 3-4.5c0-2-2-2-3-.5z" fill="currentColor"></path></svg>
+        <span>Golden Care</span>
+      </a>
+      
+      <button class="navbar-toggler" type="button" id="mobile-menu-toggle" aria-controls="navbar-nav-container" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbar-nav-container">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item dropdown-custom">
+            <a class="nav-link-custom dropdown-toggle" href="#" id="homeDropdown" role="button" aria-haspopup="true" aria-expanded="false">Home</a>
+            <div class="dropdown-menu-custom" aria-labelledby="homeDropdown">
+              <a class="dropdown-item-custom" href="index.html">Home - Senior Focus</a>
+              <a class="dropdown-item-custom" href="home-2.html">Home 2 - Caregiver Focus</a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom" href="shop.html">Shop</a>
+          </li>
+                    <li class="nav-item">
+            <a class="nav-link-custom" href="senior-favorites.html">Senior Favorites</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom" href="blog.html">Blog</a>
+          </li>
+                    <li class="nav-item">
+            <a class="nav-link-custom" href="dashboard.html">Dashboard</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom" href="contact.html">Contact</a>
+          </li>
+          
+                    <!-- Action buttons grouped horizontally on mobile -->
+          <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+            <div class="d-flex align-items-center gap-2 flex-wrap navbar-actions-group">
+              <a href="cart.html" class="nav-link-custom icon-only position-relative d-flex align-items-center justify-content-center border rounded" style="border-color: var(--border) !important; width: 44px; height: 44px; padding: 0;" aria-label="Shopping Cart">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px;" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1,0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0,1-1.12-1.243l1.264-12A1.125 1.125 0 0,1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 1,1-.75 0 .375.375 0 0,1 .75 0zm7.5 0a.375.375 0 1,1-.75 0 .375.375 0 0,1 .75 0z" /></svg>
+                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count-badge" style="display: none; font-size: 0.8rem;">0</span>
+              </a>
+              <button id="theme-toggle-btn-nav" class="btn btn-outline-custom d-flex align-items-center justify-content-center p-2" aria-label="Toggle dark mode" style="width: 44px; height: 44px; border-radius: 50%;">
+                <svg class="theme-icon-dark" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px;" aria-hidden="true"><path d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998z" /></svg>
+                <svg class="theme-icon-light" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px; display: none;" aria-hidden="true"><path d="M12 3v2.25m0 13.5V21M4.95 4.95l1.59 1.59m10.91 10.91l1.59 1.59M3 12h2.25m13.5 0H21M4.95 19.05l1.59-1.59m10.91-10.91l1.59-1.59M12 8.25a3.75 3.75 0 1,0 0 7.5 3.75 0 0,0 0-7.5z" /></svg>
+              </button>
+              <button id="a11y-rtl-btn-nav" class="btn btn-outline-custom d-flex align-items-center justify-content-center p-2 font-weight-bold" aria-label="Toggle right-to-left layout" style="width: 44px; height: 44px; border-radius: 50%; font-size: 0.85rem;">
+                RTL
+              </button>
+              <a href="signup.html" class="btn-custom btn-primary-custom" style="padding: 8px 20px; min-height: var(--touch-target-min); margin-top: 0 !important;">Sign Up</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content Anchor -->
+  <main id="main-content">
+    <div class="container py-5" style="max-width: 900px;">
+      
+      <!-- Stepper Progress Header -->
+      <header class="checkout-stepper-wrapper mb-5">
+        <h1 class="h2 text-primary font-headings text-center mb-4">Complete Your Order</h1>
+        <div class="checkout-stepper" role="progressbar" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1" aria-valuetext="Step 1 of 5: Delivery Address">
+          <div class="checkout-stepper-active-line" id="stepper-line"></div>
+          
+          <div class="checkout-step-indicator active" id="indicator-1">
+            <div class="checkout-step-number">1</div>
+            <span class="checkout-step-text">Address</span>
+          </div>
+
+          <div class="checkout-step-indicator" id="indicator-2">
+            <div class="checkout-step-number">2</div>
+            <span class="checkout-step-text">Schedule</span>
+          </div>
+
+          <div class="checkout-step-indicator" id="indicator-3">
+            <div class="checkout-step-number">3</div>
+            <span class="checkout-step-text">Review</span>
+          </div>
+
+          <div class="checkout-step-indicator" id="indicator-4">
+            <div class="checkout-step-number">4</div>
+            <span class="checkout-step-text">Payment</span>
+          </div>
+
+          <div class="checkout-step-indicator" id="indicator-5">
+            <div class="checkout-step-number">5</div>
+            <span class="checkout-step-text">Done</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Stepper Form Panel Cards -->
+      <div class="card p-4 border-2 shadow-sm" style="border-radius: var(--border-radius-lg);">
+        <form id="checkout-multistep-form" novalidate>
+          
+          <!-- STEP 1: Address Details -->
+          <div class="checkout-step-panel" id="step-panel-1">
+            <h2 class="h4 text-primary mb-3">Step 1: Where should we deliver?</h2>
+            
+            <div class="form-group-custom">
+              <label for="checkout-profile-select" class="form-label-custom">Quick-Select Pre-Saved Address</label>
+              <select id="checkout-profile-select" class="form-select-custom" aria-label="Select saved delivery profile">
+                <option value="">-- Enter a new address below --</option>
+                <option value="betty" selected>Grandma Betty - 742 Evergreen Terrace</option>
+                <option value="frank">Grandfather Frank - 109 Pine Lane</option>
+              </select>
+            </div>
+
+            <div class="form-group-custom">
+              <label for="checkout-name" class="form-label-custom">Senior / Recipient Full Name *</label>
+              <input type="text" id="checkout-name" class="form-control-custom" required value="Betty Betty" aria-required="true">
+            </div>
+
+            <div class="form-group-custom">
+              <label for="checkout-address" class="form-label-custom">Street Address *</label>
+              <input type="text" id="checkout-address" class="form-control-custom" required value="742 Evergreen Terrace, Springfield" aria-required="true">
+            </div>
+
+            <div class="form-group-custom">
+              <label for="checkout-phone" class="form-label-custom">Recipient Phone Number *</label>
+              <input type="tel" id="checkout-phone" class="form-control-custom" required value="555-0142" aria-required="true" placeholder="e.g. 555-123-4567">
+            </div>
+            
+            <div class="d-flex justify-content-end mt-4">
+              <button type="button" class="btn-custom btn-primary-custom btn-next-step" data-current="1">Continue to Delivery Schedule</button>
+            </div>
+          </div>
+
+          <!-- STEP 2: Delivery Scheduling & Notes -->
+          <div class="checkout-step-panel" id="step-panel-2" style="display: none;">
+            <h2 class="h4 text-primary mb-3">Step 2: When should we deliver?</h2>
+
+            <div class="form-group-custom">
+              <label for="checkout-date" class="form-label-custom">Delivery Date *</label>
+              <input type="date" id="checkout-date" class="form-control-custom" required value="2026-08-18" aria-required="true">
+            </div>
+
+            <div class="form-group-custom">
+              <label for="checkout-window" class="form-label-custom">Preferred Time Window *</label>
+              <select id="checkout-window" class="form-select-custom" required aria-required="true">
+                <option value="morning" selected>Morning (8:00 AM - 12:00 PM)</option>
+                <option value="afternoon">Afternoon (12:00 PM - 4:00 PM)</option>
+                <option value="evening">Evening (4:00 PM - 8:00 PM)</option>
+              </select>
+            </div>
+
+            <div class="form-group-custom">
+              <label for="checkout-notes" class="form-label-custom">Special Delivery Notes & Instructions</label>
+              <textarea id="checkout-notes" class="form-control-custom" rows="3" placeholder="e.g. Grandma Betty moves slowly, please ring doorbell twice and wait. Or leave on porch table.">Ring doorbell twice and leave on green bench. Betty moves slowly.</textarea>
+            </div>
+
+            <div class="form-check mb-4" style="font-size: 1.15rem;">
+              <input class="form-check-input" type="checkbox" id="checkout-leave-door" checked>
+              <label class="form-check-label text-secondary" for="checkout-leave-door">
+                Leave groceries at door if recipient does not answer
+              </label>
+            </div>
+
+            <div class="d-flex justify-content-between mt-4">
+              <button type="button" class="btn btn-outline-secondary py-2 px-4 btn-prev-step" data-current="2" style="border-radius: var(--border-radius-sm);">Back</button>
+              <button type="button" class="btn-custom btn-primary-custom btn-next-step" data-current="2">Review Order Items</button>
+            </div>
+          </div>
+
+          <!-- STEP 3: Order Review -->
+          <div class="checkout-step-panel" id="step-panel-3" style="display: none;">
+            <h2 class="h4 text-primary mb-3">Step 3: Review Your Order</h2>
+
+            <!-- Review summaries text box -->
+            <div class="border rounded p-3 bg-light mb-4 text-sm">
+              <h3 class="h6 text-success mb-2">Delivery Summary</h3>
+              <p class="mb-1"><strong>Recipient:</strong> <span id="review-recipient-name">Betty</span></p>
+              <p class="mb-1"><strong>Address:</strong> <span id="review-recipient-address">742 Evergreen Terrace</span></p>
+              <p class="mb-1"><strong>Window:</strong> <span id="review-recipient-window">Morning</span></p>
+              <p class="mb-0"><strong>Instructions:</strong> <span id="review-recipient-notes">Ring doorbell twice</span></p>
+            </div>
+
+            <!-- Review Items list container -->
+            <h3 class="h6 text-primary mb-2">Review Groceries</h3>
+            <div id="checkout-items-review-list" class="mb-4">
+              <!-- Rendered dynamically -->
+            </div>
+
+            <div class="d-flex justify-content-between mt-4">
+              <button type="button" class="btn btn-outline-secondary py-2 px-4 btn-prev-step" data-current="3" style="border-radius: var(--border-radius-sm);">Back</button>
+              <button type="button" class="btn-custom btn-primary-custom btn-next-step" data-current="3">Proceed to Payment</button>
+            </div>
+          </div>
+
+          <!-- STEP 4: Payment -->
+          <div class="checkout-step-panel" id="step-panel-4" style="display: none;">
+            <h2 class="h4 text-primary mb-3">Step 4: Choose Payment Method</h2>
+
+            <div class="form-group-custom">
+              <label for="checkout-payment-type" class="form-label-custom">Payment Mode</label>
+              <select id="checkout-payment-type" class="form-select-custom" aria-label="Select payment mode">
+                <option value="cod" selected>Cash/Check on Delivery (Recommended for Seniors)</option>
+                <option value="card">Credit or Debit Card</option>
+              </select>
+            </div>
+
+            <!-- Card inputs block -->
+            <div id="card-fields-wrapper" class="border rounded p-3 bg-light mb-4" style="display: none;">
+              <div class="form-group-custom">
+                <label for="card-number" class="form-label-custom">Card Number</label>
+                <input type="text" id="card-number" class="form-control-custom" placeholder="0000 0000 0000 0000" aria-label="Card number input">
+              </div>
+              <div class="row">
+                <div class="col-6">
+                  <div class="form-group-custom">
+                    <label for="card-expiry" class="form-label-custom">Expiry Date</label>
+                    <input type="text" id="card-expiry" class="form-control-custom" placeholder="MM/YY" aria-label="Expiry date MM/YY">
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="form-group-custom">
+                    <label for="card-cvv" class="form-label-custom">CVV</label>
+                    <input type="text" id="card-cvv" class="form-control-custom" placeholder="000" aria-label="Card security code">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <p class="text-xs text-muted mb-4" style="font-size: 0.95rem;">By completing your order, you agree to our transparent pricing policy and coordinate grocery drop-offs according to scheduled instructions.</p>
+
+            <div class="d-flex justify-content-between mt-4">
+              <button type="button" class="btn btn-outline-secondary py-2 px-4 btn-prev-step" data-current="4" style="border-radius: var(--border-radius-sm);">Back</button>
+              <button type="button" class="btn-custom btn-primary-custom btn-submit-checkout">Place Order Now</button>
+            </div>
+          </div>
+
+          <!-- STEP 5: Confirmation (Completed) -->
+          <div class="checkout-step-panel text-center py-4" id="step-panel-5" style="display: none;">
+            <svg viewBox="0 0 24 24" width="72" height="72" fill="none" stroke="var(--success)" stroke-width="2" class="mb-4"><circle cx="12" cy="12" r="10" fill="var(--success-bg)"></circle><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            <h2 class="h3 text-success mb-2">Order Confirmed!</h2>
+            <p class="lead mb-4 text-muted">Your order <strong>#SG-8045</strong> has been placed and is currently being sent to the store packers.</p>
+            
+            <div class="border rounded p-3 bg-light text-start mx-auto mb-4 text-sm" style="max-width: 480px;">
+              <h3 class="h6 mb-2">Simulated Live Delivery Details:</h3>
+              <p class="mb-1"><strong>Recipient:</strong> <span id="conf-recipient-name">Grandma Betty</span></p>
+              <p class="mb-1"><strong>Scheduled slot:</strong> <span id="conf-recipient-slot">Morning Window</span></p>
+              <p class="mb-0"><strong>Live Delivery tracking is now open:</strong> Click the button below to track the vehicle.</p>
+            </div>
+
+            <div class="d-flex justify-content-center gap-3">
+              <a href="login.html" class="btn-custom btn-primary-custom" id="btn-goto-tracking">Track Your Delivery Live</a>
+              <a href="shop.html" class="btn-custom btn-outline-custom">Return to Shop</a>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <a class="footer-logo" href="index.html">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M12 14c-1-1.5-3-1.5-3 .5 0 2 3 4.5 3 4.5s3-2.5 3-4.5c0-2-2-2-3-.5z" fill="currentColor"></path></svg>
+            <span>Golden Care</span>
+          </a>
+          <div class="footer-social-icons d-flex gap-3 mt-3 mb-4">
+            <a href="#" class="text-muted" aria-label="Follow us on Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"/></svg>
+            </a>
+            <a href="#" class="text-muted" aria-label="Follow us on Twitter">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+            </a>
+            <a href="#" class="text-muted" aria-label="Follow us on Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="#" class="text-muted" aria-label="Follow us on YouTube">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M23.498 6.163a3.003 3.003 0 00-2.11-2.107C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.388.511a3.003 3.003 0 00-2.11 2.107C0 8.053 0 12 0 12s0 3.947.502 5.837a3.003 3.003 0 002.11 2.107c1.883.511 9.388.511 9.388.511s7.505 0 9.388-.511a3.003 3.003 0 002.11-2.107c.502-1.89.502-5.837.502-5.837s0-3.947-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </div>
+          <p class="mb-1 text-sm"><strong>Phone:</strong> <a href="tel:18005550199" class="text-decoration-none text-muted">1-800-555-0199</a></p>
+          <p class="mb-1 text-sm"><strong>Email:</strong> <a href="mailto:support@goldencaregroceries.com" class="text-decoration-none text-muted">support@goldencaregroceries.com</a></p>
+          <p class="mb-0 text-sm"><strong>Hours:</strong> Mon - Sun, 7am - 8pm</p>
+        </div>
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <h2 class="footer-heading">Shop</h2>
+          <ul class="footer-links">
+            <li class="footer-link-item"><a href="shop.html">Fresh Produce</a></li>
+            <li class="footer-link-item"><a href="shop.html">Pantry Staples</a></li>
+            <li class="footer-link-item"><a href="shop.html">Dairy & Fresh Eggs</a></li>
+            <li class="footer-link-item"><a href="shop.html">Bakery Products</a></li>
+            <li class="footer-link-item"><a href="household-essentials.html">Household Essentials</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <h2 class="footer-heading">Customer Support</h2>
+          <ul class="footer-links">
+            <li class="footer-link-item"><a href="index.html#how-it-works">How It Works</a></li>
+            <li class="footer-link-item"><a href="contact.html">Delivery Information</a></li>
+            <li class="footer-link-item"><a href="home-2.html#pricing-plans">Recurring Delivery Plans</a></li>
+            <li class="footer-link-item"><a href="login.html">Order Tracking</a></li>
+            <li class="footer-link-item"><a href="index.html#faq-section">Frequently Asked Questions</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-md-6 col-xl-3">
+          <h2 class="footer-heading">Family & Caregivers</h2>
+          <ul class="footer-links">
+            <li class="footer-link-item"><a href="login.html">Caregiver Dashboard</a></li>
+            <li class="footer-link-item"><a href="login.html">Senior Profiles</a></li>
+            <li class="footer-link-item"><a href="login.html">Saved Shopping Lists</a></li>
+            <li class="footer-link-item"><a href="login.html">Order History</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 Golden Care Groceries. All rights reserved. Designed for dignity and simplicity.</p>
+        <div class="d-flex gap-3">
+          <a href="#" class="text-muted text-decoration-none">Privacy Policy</a>
+          <a href="#" class="text-muted text-decoration-none">Terms of Service</a>
+          <a href="#" class="text-muted text-decoration-none">Accessibility Statement</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  
+  <script src="assets/js/theme-toggle.js"></script>
+  <script src="assets/js/accessibility.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/animations.js"></script>
+
+  <!-- Checkout Controller Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const stepper = document.querySelector('.checkout-stepper');
+      const stepperLine = document.getElementById('stepper-line');
+      
+      const panels = {
+        1: document.getElementById('step-panel-1'),
+        2: document.getElementById('step-panel-2'),
+        3: document.getElementById('step-panel-3'),
+        4: document.getElementById('step-panel-4'),
+        5: document.getElementById('step-panel-5')
+      };
+
+      const indicators = {
+        1: document.getElementById('indicator-1'),
+        2: document.getElementById('indicator-2'),
+        3: document.getElementById('indicator-3'),
+        4: document.getElementById('indicator-4'),
+        5: document.getElementById('indicator-5')
+      };
+
+      let currentStep = 1;
+
+      // Handle profile quick select triggers values loading
+      const profileSelect = document.getElementById('checkout-profile-select');
+      const nameInput = document.getElementById('checkout-name');
+      const addressInput = document.getElementById('checkout-address');
+      const phoneInput = document.getElementById('checkout-phone');
+      const notesInput = document.getElementById('checkout-notes');
+      const windowSelect = document.getElementById('checkout-window');
+
+      if (profileSelect) {
+        profileSelect.addEventListener('change', () => {
+          const val = profileSelect.value;
+          if (val === 'betty') {
+            nameInput.value = 'Grandma Betty';
+            addressInput.value = '742 Evergreen Terrace, Springfield';
+            phoneInput.value = '555-0142';
+            notesInput.value = 'Ring doorbell twice and leave on green bench. Betty moves slowly.';
+            windowSelect.value = 'morning';
+          } else if (val === 'frank') {
+            nameInput.value = 'Grandfather Frank';
+            addressInput.value = '109 Pine Lane, Apartment 4B, Riverdale';
+            phoneInput.value = '555-0199';
+            notesInput.value = 'Call on phone (555-0199) upon arrival. Dial 042 on keypad.';
+            windowSelect.value = 'afternoon';
+          }
+        });
+      }
+
+      // Next buttons
+      document.querySelectorAll('.btn-next-step').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const step = parseInt(btn.getAttribute('data-current'));
+          
+          // Basic fields validation
+          if (step === 1) {
+            if (!nameInput.value || !addressInput.value || !phoneInput.value) {
+              if (window.SeniorGrocery) window.SeniorGrocery.showToast('Please fill out all required address fields.', 'danger');
+              return;
+            }
+          } else if (step === 2) {
+            const dateInput = document.getElementById('checkout-date');
+            if (!dateInput.value) {
+              if (window.SeniorGrocery) window.SeniorGrocery.showToast('Please choose a delivery date.', 'danger');
+              return;
+            }
+            // Populate step 3 review details
+            document.getElementById('review-recipient-name').textContent = nameInput.value;
+            document.getElementById('review-recipient-address').textContent = addressInput.value;
+            document.getElementById('review-recipient-window').textContent = windowSelect.options[windowSelect.selectedIndex].text;
+            document.getElementById('review-recipient-notes').textContent = notesInput.value || 'None';
+
+            // Populate step 3 review items list
+            const reviewList = document.getElementById('checkout-items-review-list');
+            if (reviewList && window.SeniorGrocery) {
+              const cart = window.SeniorGrocery.getCart();
+              if (cart.length === 0) {
+                reviewList.innerHTML = `<p class="text-danger font-weight-bold">Your cart is empty! Please return to shop.</p>`;
+              } else {
+                reviewList.innerHTML = cart.map(item => `
+                  <div class="d-flex justify-content-between text-sm py-2 border-bottom">
+                    <span>${item.name} (${item.weight}) x ${item.quantity}</span>
+                    <span class="font-weight-bold">$${(item.price * item.quantity).toFixed(2)}</span>
+                  </div>
+                `).join('');
+                
+                const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+                reviewList.innerHTML += `
+                  <div class="d-flex justify-content-between pt-3 font-weight-bold">
+                    <span>Subtotal</span>
+                    <span>$${subtotal.toFixed(2)}</span>
+                  </div>
+                `;
+              }
+            }
+          }
+
+          gotoStep(step + 1);
+        });
+      });
+
+      // Prev buttons
+      document.querySelectorAll('.btn-prev-step').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const step = parseInt(btn.getAttribute('data-current'));
+          gotoStep(step - 1);
+        });
+      });
+
+      // Toggle card payment fields
+      const paySelect = document.getElementById('checkout-payment-type');
+      const cardFields = document.getElementById('card-fields-wrapper');
+      if (paySelect && cardFields) {
+        paySelect.addEventListener('change', () => {
+          cardFields.style.display = paySelect.value === 'card' ? 'block' : 'none';
+        });
+      }
+
+      // Submit checkout form
+      const submitBtn = document.querySelector('.btn-submit-checkout');
+      if (submitBtn) {
+        submitBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          
+          if (paySelect.value === 'card') {
+            const num = document.getElementById('card-number').value;
+            const exp = document.getElementById('card-expiry').value;
+            const cvv = document.getElementById('card-cvv').value;
+            if (!num || !exp || !cvv) {
+              if (window.SeniorGrocery) window.SeniorGrocery.showToast('Please fill out card details.', 'danger');
+              return;
+            }
+          }
+
+          // Populate step 5 summaries
+          document.getElementById('conf-recipient-name').textContent = nameInput.value;
+          document.getElementById('conf-recipient-slot').textContent = `${document.getElementById('checkout-date').value} (${windowSelect.options[windowSelect.selectedIndex].text})`;
+
+          // Setup order tracking link storage
+          localStorage.setItem('tracker_recipient_name', nameInput.value);
+          localStorage.setItem('tracker_recipient_address', addressInput.value);
+          localStorage.setItem('tracker_recipient_instructions', notesInput.value || 'Leave at door');
+          
+          // Success Order Placement
+          if (window.SeniorGrocery) {
+            window.SeniorGrocery.clearCart();
+            window.SeniorGrocery.showToast('Order placed successfully!', 'success');
+          }
+
+          gotoStep(5);
+        });
+      }
+
+      function gotoStep(step) {
+        currentStep = step;
+        
+        // Update Stepper Progress Attribute
+        stepper.setAttribute('aria-valuenow', step);
+        const stepLabels = { 1: 'Address', 2: 'Schedule', 3: 'Review', 4: 'Payment', 5: 'Done' };
+        stepper.setAttribute('aria-valuetext', `Step ${step} of 5: ${stepLabels[step]}`);
+
+        // Toggle panel display states
+        Object.keys(panels).forEach(p => {
+          panels[p].style.display = parseInt(p) === step ? 'block' : 'none';
+        });
+
+        // Toggle stepper indicator classes
+        Object.keys(indicators).forEach(ind => {
+          const el = indicators[ind];
+          el.classList.toggle('active', parseInt(ind) === step);
+          el.classList.toggle('completed', parseInt(ind) < step);
+        });
+
+        // Set stepper progress line width
+        const linePercent = { 1: '0%', 2: '25%', 3: '50%', 4: '75%', 5: '100%' };
+        stepperLine.style.width = linePercent[step];
+      }
+    });
+  </script>
+</body>
+</html>
