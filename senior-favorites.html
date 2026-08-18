@@ -11,6 +11,9 @@
   <meta name="author" content="Golden Care Groceries">
   <title>Senior Favorites - Golden Care Groceries</title>
 
+    <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
   <!-- CSS Stylesheets -->
   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
@@ -29,10 +32,14 @@
       <a class="navbar-brand-custom" href="index.html">
         <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2"
           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
-          <line x1="3" y1="6" x2="21" y2="6"></line>
-          <path d="M16 10a4 4 0 0 1-8 0"></path>
-          <path d="M12 14c-1-1.5-3-1.5-3 .5 0 2 3 4.5 3 4.5s3-2.5 3-4.5c0-2-2-2-3-.5z" fill="currentColor"></path>
+          <!-- Basket Handle -->
+          <path d="M8 9V6a4 4 0 0 1 8 0v3"></path>
+          <!-- Basket Body -->
+          <path d="M3 9h18v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9z"></path>
+          <!-- Basket Lower Mesh/Support -->
+          <path d="M5 13l1.5 6.5A1.5 1.5 0 0 0 8 21h8a1.5 1.5 0 0 0 1.5-1.5L19 13"></path>
+          <!-- Central Heart Emblem -->
+          <path d="M12 14.5c-1-1.2-2.5-1.2-2.5.4 0 1.2 2.5 2.8 2.5 2.8s2.5-1.6 2.5-2.8c0-1.6-1.5-1.6-2-.4z" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.5"></path>
         </svg>
         <span>Golden Care</span>
       </a>
@@ -96,7 +103,7 @@
                   stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px; display: none;"
                   aria-hidden="true">
                   <path
-                    d="M12 3v2.25m0 13.5V21M4.95 4.95l1.59 1.59m10.91 10.91l1.59 1.59M3 12h2.25m13.5 0H21M4.95 19.05l1.59-1.59m10.91-10.91l1.59-1.59M12 8.25a3.75 3.75 0 1,0 0 7.5 3.75 0 0,0 0-7.5z" />
+                    d="M12 3v2.25m0 13.5V21M4.95 4.95l1.59 1.59m10.91 10.91l1.59 1.59M3 12h2.25m13.5 0H21M4.95 19.05l1.59-1.59m10.91-10.91l1.59-1.59M12 8.25a3.75 3.75 0 1,0 0 7.5 3.75 3.75 0 0,0 0-7.5z" />
                 </svg>
               </button>
               <button id="a11y-rtl-btn-nav"
@@ -116,20 +123,24 @@
 
   <!-- Main Content Anchor -->
   <main id="main-content">
-    <div class="container py-5">
-      <!-- Page Header -->
-      <div class="section-title-wrapper text-center mb-5">
-        <h1 class="h2 text-primary font-headings">Senior Favorites</h1>
-        <p class="lead text-muted mb-0 mx-auto" style="max-width: 600px;">Our most popular groceries and pre-assembled
-          staple lists for single-click checkout additions.</p>
+    <!-- Subpage Hero Banner -->
+    <section class="subpage-hero bg-light" aria-labelledby="subpage-hero-title">
+      <div class="container">
+        <div class="section-title-wrapper">
+          <h1 id="subpage-hero-title" class="h2 text-primary font-headings">Senior Favorites</h1>
+          <p class="lead text-muted">Our most popular groceries and pre-assembled staple lists for single-click checkout additions.</p>
+        </div>
       </div>
+    </section>
+
+    <div class="container py-5">
 
       <!-- Pre-assembled Combos Section -->
       <section class="mb-5" aria-labelledby="combos-title">
         <h2 id="combos-title" class="h3 text-primary mb-4">Staple Grocery Combos</h2>
         <div class="row g-4 justify-content-center">
           <!-- Combo Box 1 -->
-          <div class="col-6 col-md-6 col-xl-4">
+          <div class="col-12 col-md-6 col-xl-4">
             <div class="card p-4 border-2 h-100 bg-light" style="border-radius: var(--border-radius-lg);">
               <div class="d-flex justify-content-between align-items-start mb-3 flex-wrap gap-2">
                 <div>
@@ -150,7 +161,7 @@
           </div>
 
           <!-- Combo Box 2 -->
-          <div class="col-6 col-md-6 col-xl-4">
+          <div class="col-12 col-md-6 col-xl-4">
             <div class="card p-4 border-2 h-100 bg-light" style="border-radius: var(--border-radius-lg);">
               <div class="d-flex justify-content-between align-items-start mb-3 flex-wrap gap-2">
                 <div>
@@ -172,7 +183,7 @@
           </div>
 
           <!-- Combo Box 3 -->
-          <div class="col-6 col-md-6 col-xl-4">
+          <div class="col-12 col-md-6 col-xl-4">
             <div class="card p-4 border-2 h-100 bg-light" style="border-radius: var(--border-radius-lg);">
               <div class="d-flex justify-content-between align-items-start mb-3 flex-wrap gap-2">
                 <div>
@@ -200,16 +211,9 @@
         <h2 id="buy-again-title" class="h3 text-primary mb-4">Buy Again (Previous Purchases)</h2>
         <div class="row g-4">
           <!-- Milk -->
-          <div class="col-6 col-md-6 col-xl-3">
+          <div class="col-12 col-md-6 col-xl-3">
             <div class="product-card">
-              <div class="product-image-wrapper">
-                <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2"
-                  style="color: #2563eb;">
-                  <rect x="35" y="30" width="30" height="50" rx="5" fill="#dbeafe" />
-                  <path d="M40 30h20l-5-15H45l-5 15z" fill="#3b82f6" /><text x="42" y="60" fill="#1e3a8a" font-size="12"
-                    font-weight="bold">MILK</text>
-                </svg>
-              </div>
+              <div class="product-image-wrapper"><img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&q=80&w=300&h=300" alt="Whole Milk (Lactose-Free)" class="product-card-img"></div>
               <span class="product-category">Dairy & Eggs</span>
               <h3 class="h5 product-name">Whole Milk (Lactose-Free)</h3>
               <span class="product-weight">Half-Gallon Jug</span>
@@ -227,7 +231,7 @@
                 </div>
                 <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="2"
                   data-product-name="Whole Milk" data-product-price="3.49" data-product-weight="Half-Gallon"
-                  data-product-image="assets/images/products/product-2.svg">
+                  data-product-image="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&q=80&w=300&h=300">
                   Buy Again
                 </button>
               </div>
@@ -235,16 +239,9 @@
           </div>
 
           <!-- Oats -->
-          <div class="col-6 col-md-6 col-xl-3">
+          <div class="col-12 col-md-6 col-xl-3">
             <div class="product-card">
-              <div class="product-image-wrapper">
-                <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2"
-                  style="color: #4f46e5;">
-                  <rect x="30" y="25" width="40" height="60" rx="5" fill="#e0e7ff" />
-                  <line x1="30" y1="45" x2="70" y2="45" stroke="#4f46e5" stroke-width="2" /><text x="35" y="60"
-                    fill="#312e81" font-size="12" font-weight="bold">OATS</text>
-                </svg>
-              </div>
+              <div class="product-image-wrapper"><img src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?auto=format&fit=crop&q=80&w=300&h=300" alt="Rolled Oats Oatmeal" class="product-card-img"></div>
               <span class="product-category">Pantry Staples</span>
               <h3 class="h5 product-name">Rolled Oats Oatmeal</h3>
               <span class="product-weight">18 oz Tub</span>
@@ -262,7 +259,7 @@
                 </div>
                 <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="4"
                   data-product-name="Rolled Oats Oats" data-product-price="4.29" data-product-weight="18 oz Tub"
-                  data-product-image="assets/images/products/product-4.svg">
+                  data-product-image="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?auto=format&fit=crop&q=80&w=300&h=300">
                   Buy Again
                 </button>
               </div>
@@ -270,18 +267,9 @@
           </div>
 
           <!-- Bread -->
-          <div class="col-6 col-md-6 col-xl-3">
+          <div class="col-12 col-md-6 col-xl-3">
             <div class="product-card">
-              <div class="product-image-wrapper">
-                <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2"
-                  style="color: #b45309;">
-                  <rect x="25" y="40" width="50" height="40" rx="8" fill="#fef3c7" />
-                  <path d="M25 45c5-15 45-15 50 0v5H25v-5z" fill="#f59e0b" />
-                  <line x1="35" y1="48" x2="35" y2="78" stroke="#d97706" stroke-width="2" />
-                  <line x1="50" y1="48" x2="50" y2="78" stroke="#d97706" stroke-width="2" />
-                  <line x1="65" y1="48" x2="65" y2="78" stroke="#d97706" stroke-width="2" />
-                </svg>
-              </div>
+              <div class="product-image-wrapper"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=300&h=300" alt="Soft Wheat Sliced Bread" class="product-card-img"></div>
               <span class="product-category">Bakery</span>
               <h3 class="h5 product-name">Soft Wheat Sliced Bread</h3>
               <span class="product-weight">20 oz Loaf</span>
@@ -299,7 +287,7 @@
                 </div>
                 <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="3"
                   data-product-name="Soft Wheat Bread" data-product-price="2.49" data-product-weight="20 oz Loaf"
-                  data-product-image="assets/images/products/product-3.svg">
+                  data-product-image="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=300&h=300">
                   Buy Again
                 </button>
               </div>
@@ -307,18 +295,9 @@
           </div>
 
           <!-- Eggs -->
-          <div class="col-6 col-md-6 col-xl-3">
+          <div class="col-12 col-md-6 col-xl-3">
             <div class="product-card">
-              <div class="product-image-wrapper">
-                <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2"
-                  style="color: #0d9488;">
-                  <ellipse cx="50" cy="50" rx="35" ry="25" fill="#ccfbf1" />
-                  <path d="M25 45c0-10 10-15 25-15s25 5 25 15" stroke="#0d9488" stroke-width="3" />
-                  <circle cx="40" cy="48" r="4" fill="#0f766e" />
-                  <circle cx="60" cy="52" r="4" fill="#0f766e" />
-                  <circle cx="50" cy="58" r="4" fill="#0f766e" />
-                </svg>
-              </div>
+              <div class="product-image-wrapper"><img src="https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&q=80&w=300&h=300" alt="Eggs Grade A Large" class="product-card-img"></div>
               <span class="product-category">Dairy & Eggs</span>
               <h3 class="h5 product-name">Eggs Grade A Large</h3>
               <span class="product-weight">Carton of 12 Eggs</span>
@@ -336,7 +315,7 @@
                 </div>
                 <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="7"
                   data-product-name="Eggs Grade A Large" data-product-price="2.99" data-product-weight="Carton of 12"
-                  data-product-image="assets/images/products/product-7.svg">
+                  data-product-image="https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&q=80&w=300&h=300">
                   Buy Again
                 </button>
               </div>
@@ -355,10 +334,14 @@
           <a class="footer-logo" href="index.html">
             <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2"
               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
-              <line x1="3" y1="6" x2="21" y2="6"></line>
-              <path d="M16 10a4 4 0 0 1-8 0"></path>
-              <path d="M12 14c-1-1.5-3-1.5-3 .5 0 2 3 4.5 3 4.5s3-2.5 3-4.5c0-2-2-2-3-.5z" fill="currentColor"></path>
+              <!-- Basket Handle -->
+              <path d="M8 9V6a4 4 0 0 1 8 0v3"></path>
+              <!-- Basket Body -->
+              <path d="M3 9h18v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9z"></path>
+              <!-- Basket Lower Mesh/Support -->
+              <path d="M5 13l1.5 6.5A1.5 1.5 0 0 0 8 21h8a1.5 1.5 0 0 0 1.5-1.5L19 13"></path>
+              <!-- Central Heart Emblem -->
+              <path d="M12 14.5c-1-1.2-2.5-1.2-2.5.4 0 1.2 2.5 2.8 2.5 2.8s2.5-1.6 2.5-2.8c0-1.6-1.5-1.6-2-.4z" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.5"></path>
             </svg>
             <span>Golden Care</span>
           </a>
@@ -369,10 +352,10 @@
                   d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z" />
               </svg>
             </a>
-            <a href="#" class="text-muted" aria-label="Follow us on Twitter">
+            <a href="#" class="text-muted" aria-label="Follow us on X (formerly Twitter)">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
                 <path
-                  d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" />
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
               </svg>
             </a>
             <a href="#" class="text-muted" aria-label="Follow us on Instagram">

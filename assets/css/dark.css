@@ -156,4 +156,28 @@
   color: var(--text-primary) !important;
 }
 
+/* Bootstrap Modal Dark Mode Overrides */
+.dark-mode .modal-content {
+  background-color: var(--surface) !important;
+  border-color: var(--border) !important;
+  color: var(--text-primary) !important;
+  box-shadow: var(--box-shadow-lg) !important;
+}
+
+.dark-mode .modal-header {
+  border-bottom-color: var(--border) !important;
+}
+
+.dark-mode .modal-header .btn-close {
+  filter: invert(1) grayscale(1) brightness(2) !important;
+}
+
+.dark-mode .modal-title {
+  color: var(--primary) !important;
+}
+
+.dark-mode .modal-footer {
+  border-top-color: var(--border) !important;
+}
+
 

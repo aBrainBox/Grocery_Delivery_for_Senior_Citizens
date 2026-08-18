@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -8,6 +8,9 @@
   <meta name="author" content="Golden Care Groceries">
   <title>Golden Care Catalog - Order Seniors Groceries Simply</title>
   
+    <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
   <!-- CSS Stylesheets -->
   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
@@ -23,7 +26,17 @@
   <nav class="navbar navbar-expand-xl navbar-custom" aria-label="Main Navigation">
     <div class="container">
       <a class="navbar-brand-custom" href="index.html">
-        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M12 14c-1-1.5-3-1.5-3 .5 0 2 3 4.5 3 4.5s3-2.5 3-4.5c0-2-2-2-3-.5z" fill="currentColor"></path></svg>
+        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <!-- Basket Handle -->
+          <path d="M8 9V6a4 4 0 0 1 8 0v3"></path>
+          <!-- Basket Body -->
+          <path d="M3 9h18v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9z"></path>
+          <!-- Basket Lower Mesh/Support -->
+          <path d="M5 13l1.5 6.5A1.5 1.5 0 0 0 8 21h8a1.5 1.5 0 0 0 1.5-1.5L19 13"></path>
+          <!-- Central Heart Emblem -->
+          <path d="M12 14.5c-1-1.2-2.5-1.2-2.5.4 0 1.2 2.5 2.8 2.5 2.8s2.5-1.6 2.5-2.8c0-1.6-1.5-1.6-2-.4z" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.5"></path>
+        </svg>
         <span>Golden Care</span>
       </a>
       
@@ -65,7 +78,7 @@
               </a>
               <button id="theme-toggle-btn-nav" class="btn btn-outline-custom d-flex align-items-center justify-content-center p-2" aria-label="Toggle dark mode" style="width: 44px; height: 44px; border-radius: 50%;">
                 <svg class="theme-icon-dark" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px;" aria-hidden="true"><path d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998z" /></svg>
-                <svg class="theme-icon-light" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px; display: none;" aria-hidden="true"><path d="M12 3v2.25m0 13.5V21M4.95 4.95l1.59 1.59m10.91 10.91l1.59 1.59M3 12h2.25m13.5 0H21M4.95 19.05l1.59-1.59m10.91-10.91l1.59-1.59M12 8.25a3.75 3.75 0 1,0 0 7.5 3.75 0 0,0 0-7.5z" /></svg>
+                <svg class="theme-icon-light" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 20px; height: 20px; display: none;" aria-hidden="true"><path d="M12 3v2.25m0 13.5V21M4.95 4.95l1.59 1.59m10.91 10.91l1.59 1.59M3 12h2.25m13.5 0H21M4.95 19.05l1.59-1.59m10.91-10.91l1.59-1.59M12 8.25a3.75 3.75 0 1,0 0 7.5 3.75 3.75 0 0,0 0-7.5z" /></svg>
               </button>
               <button id="a11y-rtl-btn-nav" class="btn btn-outline-custom d-flex align-items-center justify-content-center p-2 font-weight-bold" aria-label="Toggle right-to-left layout" style="width: 44px; height: 44px; border-radius: 50%; font-size: 0.85rem;">
                 RTL
@@ -80,13 +93,17 @@
 
   <!-- Main Content Anchor -->
   <main id="main-content">
-    <div class="container py-5">
-
-      <!-- Center-aligned Shop Page Header / Hero -->
-      <div class="section-title-wrapper text-center mb-5">
-        <h1 class="h2 text-primary font-headings">Fresh Groceries & Household Essentials</h1>
-        <p class="lead text-muted max-width-600 mx-auto">Explore our simple, senior-friendly catalog. Adjust settings, filter by category, or call us directly to place orders.</p>
+    <!-- Subpage Hero Banner -->
+    <section class="subpage-hero bg-light" aria-labelledby="subpage-hero-title">
+      <div class="container">
+        <div class="section-title-wrapper">
+          <h1 id="subpage-hero-title" class="h2 text-primary font-headings">Fresh Groceries & Household Essentials</h1>
+          <p class="lead text-muted">Explore our simple, senior-friendly catalog. Adjust settings, filter by category, or call us directly to place orders.</p>
+        </div>
       </div>
+    </section>
+
+    <div class="container py-5">
 
       <div class="row">
         <!-- Sidebar Filters Column -->
@@ -156,12 +173,10 @@
           <!-- Product Cards Grid -->
           <div class="row g-4" id="shop-product-grid">
             <!-- Product 1 -->
-            <div class="col-6 col-md-6 col-xl-4 product-card-col" data-category="Produce">
+            <div class="col-12 col-md-6 col-xl-4 product-card-col" data-category="Produce">
               <div class="product-card">
                 <span class="product-badge">Popular</span>
-                <div class="product-image-wrapper">
-                  <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2" style="color: #b91c1c;"><path d="M50 20c-15 0-25 15-25 35s15 25 25 25 25-5 25-25-10-35-25-35z" fill="#fecaca"/><path d="M50 20s3-5 5-8" stroke="#16a34a" stroke-width="3"/><path d="M48 10c5 0 10 5 10 5" stroke="#16a34a" stroke-width="3"/></svg>
-                </div>
+                <div class="product-image-wrapper"><img src="https://images.unsplash.com/photo-1619546813926-a78fa6372cd2?auto=format&fit=crop&q=80&w=300&h=300" alt="Fresh Red Apples" class="product-card-img"></div>
                 <span class="product-category">Produce</span>
                 <a href="product-details.html" class="product-name">Fresh Red Apples</a>
                 <span class="product-weight">approx. 1 lb pack</span>
@@ -178,18 +193,16 @@
                     </div>
                   </div>
                   <div class="product-buy-row">
-                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="1" data-product-name="Fresh Red Apples" data-product-price="2.99" data-product-weight="approx. 1 lb" data-product-image="assets/images/products/product-1.svg">Add to Cart</button>
+                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="1" data-product-name="Fresh Red Apples" data-product-price="2.99" data-product-weight="approx. 1 lb" data-product-image="https://images.unsplash.com/photo-1619546813926-a78fa6372cd2?auto=format&fit=crop&q=80&w=300&h=300">Add to Cart</button>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- Product 2 -->
-            <div class="col-6 col-md-6 col-xl-4 product-card-col" data-category="Dairy & Eggs">
+            <div class="col-12 col-md-6 col-xl-4 product-card-col" data-category="Dairy & Eggs">
               <div class="product-card">
-                <div class="product-image-wrapper">
-                  <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2" style="color: #2563eb;"><rect x="35" y="30" width="30" height="50" rx="5" fill="#dbeafe"/><path d="M40 30h20l-5-15H45l-5 15z" fill="#3b82f6"/><text x="42" y="60" fill="#1e3a8a" font-size="12" font-weight="bold">MILK</text></svg>
-                </div>
+                <div class="product-image-wrapper"><img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&q=80&w=300&h=300" alt="Whole Milk (Lactose-Free)" class="product-card-img"></div>
                 <span class="product-category">Dairy & Eggs</span>
                 <a href="product-details.html" class="product-name">Whole Milk (Lactose-Free)</a>
                 <span class="product-weight">Half-Gallon Jug</span>
@@ -206,18 +219,16 @@
                     </div>
                   </div>
                   <div class="product-buy-row">
-                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="2" data-product-name="Whole Milk" data-product-price="3.49" data-product-weight="Half-Gallon" data-product-image="assets/images/products/product-2.svg">Add to Cart</button>
+                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="2" data-product-name="Whole Milk" data-product-price="3.49" data-product-weight="Half-Gallon" data-product-image="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&q=80&w=300&h=300">Add to Cart</button>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- Product 3 -->
-            <div class="col-6 col-md-6 col-xl-4 product-card-col" data-category="Bakery">
+            <div class="col-12 col-md-6 col-xl-4 product-card-col" data-category="Bakery">
               <div class="product-card">
-                <div class="product-image-wrapper">
-                  <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2" style="color: #b45309;"><rect x="25" y="40" width="50" height="40" rx="8" fill="#fef3c7"/><path d="M25 45c5-15 45-15 50 0v5H25v-5z" fill="#f59e0b"/><line x1="35" y1="48" x2="35" y2="78" stroke="#d97706" stroke-width="2"/><line x1="50" y1="48" x2="50" y2="78" stroke="#d97706" stroke-width="2"/><line x1="65" y1="48" x2="65" y2="78" stroke="#d97706" stroke-width="2"/></svg>
-                </div>
+                <div class="product-image-wrapper"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=300&h=300" alt="Soft Wheat Sliced Bread" class="product-card-img"></div>
                 <span class="product-category">Bakery</span>
                 <a href="product-details.html" class="product-name">Soft Wheat Sliced Bread</a>
                 <span class="product-weight">20 oz Loaf</span>
@@ -234,19 +245,17 @@
                     </div>
                   </div>
                   <div class="product-buy-row">
-                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="3" data-product-name="Soft Wheat Bread" data-product-price="2.49" data-product-weight="20 oz Loaf" data-product-image="assets/images/products/product-3.svg">Add to Cart</button>
+                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="3" data-product-name="Soft Wheat Bread" data-product-price="2.49" data-product-weight="20 oz Loaf" data-product-image="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=300&h=300">Add to Cart</button>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- Product 4 -->
-            <div class="col-6 col-md-6 col-xl-4 product-card-col" data-category="Pantry Staples">
+            <div class="col-12 col-md-6 col-xl-4 product-card-col" data-category="Pantry Staples">
               <div class="product-card">
                 <span class="product-badge">Hot</span>
-                <div class="product-image-wrapper">
-                  <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2" style="color: #4f46e5;"><rect x="30" y="25" width="40" height="60" rx="5" fill="#e0e7ff"/><line x1="30" y1="45" x2="70" y2="45" stroke="#4f46e5" stroke-width="2"/><text x="35" y="60" fill="#312e81" font-size="12" font-weight="bold">OATS</text></svg>
-                </div>
+                <div class="product-image-wrapper"><img src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?auto=format&fit=crop&q=80&w=300&h=300" alt="Rolled Oats Oatmeal" class="product-card-img"></div>
                 <span class="product-category">Pantry Staples</span>
                 <a href="product-details.html" class="product-name">Rolled Oats Oatmeal</a>
                 <span class="product-weight">18 oz Tub</span>
@@ -263,18 +272,16 @@
                     </div>
                   </div>
                   <div class="product-buy-row">
-                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="4" data-product-name="Rolled Oats Oats" data-product-price="4.29" data-product-weight="18 oz Tub" data-product-image="assets/images/products/product-4.svg">Add to Cart</button>
+                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="4" data-product-name="Rolled Oats Oats" data-product-price="4.29" data-product-weight="18 oz Tub" data-product-image="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?auto=format&fit=crop&q=80&w=300&h=300">Add to Cart</button>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- Product 5 -->
-            <div class="col-6 col-md-6 col-xl-4 product-card-col" data-category="Household">
+            <div class="col-12 col-md-6 col-xl-4 product-card-col" data-category="Household">
               <div class="product-card">
-                <div class="product-image-wrapper">
-                  <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2" style="color: #65a30d;"><rect x="35" y="20" width="30" height="60" rx="3" fill="#f0fdf4"/><line x1="35" y1="40" x2="65" y2="40" stroke="#65a30d" stroke-dasharray="2,2"/><text x="38" y="55" fill="#365314" font-size="10" font-weight="bold">PAPER</text></svg>
-                </div>
+                <div class="product-image-wrapper"><img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&q=80&w=300&h=300" alt="Thick Paper Towels" class="product-card-img"></div>
                 <span class="product-category">Household</span>
                 <a href="product-details.html" class="product-name">Thick Paper Towels</a>
                 <span class="product-weight">Pack of 4 Rolls</span>
@@ -291,18 +298,16 @@
                     </div>
                   </div>
                   <div class="product-buy-row">
-                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="5" data-product-name="Thick Paper Towels" data-product-price="5.99" data-product-weight="4 Rolls" data-product-image="assets/images/products/product-5.svg">Add to Cart</button>
+                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="5" data-product-name="Thick Paper Towels" data-product-price="5.99" data-product-weight="4 Rolls" data-product-image="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&q=80&w=300&h=300">Add to Cart</button>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- Product 6 -->
-            <div class="col-6 col-md-6 col-xl-4 product-card-col" data-category="Produce">
+            <div class="col-12 col-md-6 col-xl-4 product-card-col" data-category="Produce">
               <div class="product-card">
-                <div class="product-image-wrapper">
-                  <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2" style="color: #16a34a;"><path d="M30 40c5-5 10 15 15-5 3-10 15 5 20-10l5 35c-15 10-35 5-40-20z" fill="#dcfce7"/></svg>
-                </div>
+                <div class="product-image-wrapper"><img src="https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&q=80&w=300&h=300" alt="Organic Spinach Pack" class="product-card-img"></div>
                 <span class="product-category">Produce</span>
                 <a href="product-details.html" class="product-name">Organic Spinach Pack</a>
                 <span class="product-weight">10 oz Bag</span>
@@ -319,19 +324,17 @@
                     </div>
                   </div>
                   <div class="product-buy-row">
-                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="6" data-product-name="Organic Spinach" data-product-price="3.29" data-product-weight="10 oz Bag" data-product-image="assets/images/products/product-6.svg">Add to Cart</button>
+                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="6" data-product-name="Organic Spinach" data-product-price="3.29" data-product-weight="10 oz Bag" data-product-image="https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&q=80&w=300&h=300">Add to Cart</button>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- Product 7 -->
-            <div class="col-6 col-md-6 col-xl-4 product-card-col" data-category="Dairy & Eggs">
+            <div class="col-12 col-md-6 col-xl-4 product-card-col" data-category="Dairy & Eggs">
               <div class="product-card">
                 <span class="product-badge">Staple</span>
-                <div class="product-image-wrapper">
-                  <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2" style="color: #0d9488;"><ellipse cx="50" cy="50" rx="35" ry="25" fill="#ccfbf1"/><path d="M25 45c0-10 10-15 25-15s25 5 25 15" stroke="#0d9488" stroke-width="3"/><circle cx="40" cy="48" r="4" fill="#0f766e"/><circle cx="60" cy="52" r="4" fill="#0f766e"/><circle cx="50" cy="58" r="4" fill="#0f766e"/></svg>
-                </div>
+                <div class="product-image-wrapper"><img src="https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&q=80&w=300&h=300" alt="Eggs Grade A Large" class="product-card-img"></div>
                 <span class="product-category">Dairy & Eggs</span>
                 <a href="product-details.html" class="product-name">Eggs Grade A Large</a>
                 <span class="product-weight">Carton of 12 Eggs</span>
@@ -348,18 +351,16 @@
                     </div>
                   </div>
                   <div class="product-buy-row">
-                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="7" data-product-name="Eggs Grade A Large" data-product-price="2.99" data-product-weight="Carton of 12" data-product-image="assets/images/products/product-7.svg">Add to Cart</button>
+                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="7" data-product-name="Eggs Grade A Large" data-product-price="2.99" data-product-weight="Carton of 12" data-product-image="https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&q=80&w=300&h=300">Add to Cart</button>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- Product 8 -->
-            <div class="col-6 col-md-6 col-xl-4 product-card-col" data-category="Produce">
+            <div class="col-12 col-md-6 col-xl-4 product-card-col" data-category="Produce">
               <div class="product-card">
-                <div class="product-image-wrapper">
-                  <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2" style="color: #eab308;"><path d="M25 65s5-15 25-15 30 10 30 10-10-15-30-15-25 20-25 20zm5-5s10-10 25-10 20 10 20 10" fill="#fef9c3"/></svg>
-                </div>
+                <div class="product-image-wrapper"><img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&q=80&w=300&h=300" alt="Sweet Fresh Bananas" class="product-card-img"></div>
                 <span class="product-category">Produce</span>
                 <a href="product-details.html" class="product-name">Sweet Fresh Bananas</a>
                 <span class="product-weight">Bunch of 5 Bananas</span>
@@ -376,18 +377,16 @@
                     </div>
                   </div>
                   <div class="product-buy-row">
-                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="8" data-product-name="Sweet Bananas" data-product-price="1.89" data-product-weight="Bunch of 5" data-product-image="assets/images/products/product-8.svg">Add to Cart</button>
+                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="8" data-product-name="Sweet Bananas" data-product-price="1.89" data-product-weight="Bunch of 5" data-product-image="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&q=80&w=300&h=300">Add to Cart</button>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- Product 9 -->
-            <div class="col-6 col-md-6 col-xl-4 product-card-col" data-category="Household">
+            <div class="col-12 col-md-6 col-xl-4 product-card-col" data-category="Household">
               <div class="product-card">
-                <div class="product-image-wrapper">
-                  <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2" style="color: #2563eb;"><rect x="25" y="25" width="50" height="60" rx="8" fill="#eff6ff"/><path d="M40 25c0-10 20-10 20 0" stroke="#2563eb" stroke-width="3"/><circle cx="50" cy="55" r="15" fill="#3b82f6" opacity="0.3"/></svg>
-                </div>
+                <div class="product-image-wrapper"><img src="https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&q=80&w=300&h=300" alt="Laundry Detergent Pods" class="product-card-img"></div>
                 <span class="product-category">Household</span>
                 <a href="product-details.html" class="product-name">Laundry Detergent Pods</a>
                 <span class="product-weight">30 count Box</span>
@@ -404,18 +403,16 @@
                     </div>
                   </div>
                   <div class="product-buy-row">
-                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="9" data-product-name="Laundry Detergent" data-product-price="12.99" data-product-weight="30ct Box" data-product-image="assets/images/products/product-9.svg">Add to Cart</button>
+                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="9" data-product-name="Laundry Detergent" data-product-price="12.99" data-product-weight="30ct Box" data-product-image="https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&q=80&w=300&h=300">Add to Cart</button>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- Product 10 -->
-            <div class="col-6 col-md-6 col-xl-4 product-card-col" data-category="Pantry Staples">
+            <div class="col-12 col-md-6 col-xl-4 product-card-col" data-category="Pantry Staples">
               <div class="product-card">
-                <div class="product-image-wrapper">
-                  <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2" style="color: #d97706;"><path d="M35 35c0-10 10-10 15-10s15 0 15 10v35c0 10-5 15-15 15s-15-5-15-15V35z" fill="#fef3c7"/><ellipse cx="50" cy="30" rx="10" ry="5" fill="#f59e0b"/><text x="40" y="60" fill="#78350f" font-size="12" font-weight="bold">HONEY</text></svg>
-                </div>
+                <div class="product-image-wrapper"><img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&q=80&w=300&h=300" alt="Pure Clover Honey" class="product-card-img"></div>
                 <span class="product-category">Pantry Staples</span>
                 <a href="product-details.html" class="product-name">Pure Clover Honey</a>
                 <span class="product-weight">12 oz Squeeze Bottle</span>
@@ -432,18 +429,16 @@
                     </div>
                   </div>
                   <div class="product-buy-row">
-                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="10" data-product-name="Clover Honey" data-product-price="4.99" data-product-weight="12 oz Bottle" data-product-image="assets/images/products/product-10.svg">Add to Cart</button>
+                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="10" data-product-name="Clover Honey" data-product-price="4.99" data-product-weight="12 oz Bottle" data-product-image="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&q=80&w=300&h=300">Add to Cart</button>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- Product 11 -->
-            <div class="col-6 col-md-6 col-xl-4 product-card-col" data-category="Produce">
+            <div class="col-12 col-md-6 col-xl-4 product-card-col" data-category="Produce">
               <div class="product-card">
-                <div class="product-image-wrapper">
-                  <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2" style="color: #dc2626;"><path d="M50 25 C30 25, 20 40, 25 65 C30 80, 70 80, 75 65 C80 40, 70 25, 50 25 Z" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><path d="M45 25l5-10m0 10l-5-10" stroke="#16a34a" stroke-width="3"/><circle cx="42" cy="45" r="1.5" fill="#991b1b"/><circle cx="58" cy="48" r="1.5" fill="#991b1b"/><circle cx="50" cy="58" r="1.5" fill="#991b1b"/></svg>
-                </div>
+                <div class="product-image-wrapper"><img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&q=80&w=300&h=300" alt="Fresh Sweet Strawberries" class="product-card-img"></div>
                 <span class="product-category">Produce</span>
                 <a href="product-details.html" class="product-name">Fresh Sweet Strawberries</a>
                 <span class="product-weight">1 lb Clamshell</span>
@@ -460,18 +455,16 @@
                     </div>
                   </div>
                   <div class="product-buy-row">
-                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="11" data-product-name="Fresh Strawberries" data-product-price="3.99" data-product-weight="1 lb Pack" data-product-image="assets/images/products/product-11.svg">Add to Cart</button>
+                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="11" data-product-name="Fresh Strawberries" data-product-price="3.99" data-product-weight="1 lb Pack" data-product-image="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&q=80&w=300&h=300">Add to Cart</button>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- Product 12 -->
-            <div class="col-6 col-md-6 col-xl-4 product-card-col" data-category="Household">
+            <div class="col-12 col-md-6 col-xl-4 product-card-col" data-category="Household">
               <div class="product-card">
-                <div class="product-image-wrapper">
-                  <svg viewBox="0 0 100 100" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2" style="color: #0891b2;"><circle cx="50" cy="50" r="30" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/><circle cx="50" cy="50" r="10" fill="#ffffff" stroke="#0891b2" stroke-dasharray="3,3"/></svg>
-                </div>
+                <div class="product-image-wrapper"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=300&h=300" alt="Soft Toilet Bath Tissue" class="product-card-img"></div>
                 <span class="product-category">Household</span>
                 <a href="product-details.html" class="product-name">Soft Toilet Bath Tissue</a>
                 <span class="product-weight">6 Mega Rolls Pack</span>
@@ -488,7 +481,7 @@
                     </div>
                   </div>
                   <div class="product-buy-row">
-                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="12" data-product-name="Soft Bath Tissue" data-product-price="6.49" data-product-weight="6 Mega Rolls" data-product-image="assets/images/products/product-12.svg">Add to Cart</button>
+                    <button class="btn-custom btn-primary-custom btn-buy-now" data-product-id="12" data-product-name="Soft Bath Tissue" data-product-price="6.49" data-product-weight="6 Mega Rolls" data-product-image="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=300&h=300">Add to Cart</button>
                   </div>
                 </div>
               </div>
@@ -505,15 +498,25 @@
       <div class="row g-4">
         <div class="col-sm-6 col-md-6 col-xl-3">
           <a class="footer-logo" href="index.html">
-            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M12 14c-1-1.5-3-1.5-3 .5 0 2 3 4.5 3 4.5s3-2.5 3-4.5c0-2-2-2-3-.5z" fill="currentColor"></path></svg>
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <!-- Basket Handle -->
+              <path d="M8 9V6a4 4 0 0 1 8 0v3"></path>
+              <!-- Basket Body -->
+              <path d="M3 9h18v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9z"></path>
+              <!-- Basket Lower Mesh/Support -->
+              <path d="M5 13l1.5 6.5A1.5 1.5 0 0 0 8 21h8a1.5 1.5 0 0 0 1.5-1.5L19 13"></path>
+              <!-- Central Heart Emblem -->
+              <path d="M12 14.5c-1-1.2-2.5-1.2-2.5.4 0 1.2 2.5 2.8 2.5 2.8s2.5-1.6 2.5-2.8c0-1.6-1.5-1.6-2-.4z" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.5"></path>
+            </svg>
             <span>Golden Care</span>
           </a>
           <div class="footer-social-icons d-flex gap-3 mt-3 mb-4">
             <a href="#" class="text-muted" aria-label="Follow us on Facebook">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"/></svg>
             </a>
-            <a href="#" class="text-muted" aria-label="Follow us on Twitter">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+            <a href="#" class="text-muted" aria-label="Follow us on X (formerly Twitter)">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
             <a href="#" class="text-muted" aria-label="Follow us on Instagram">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
