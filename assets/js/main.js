@@ -129,6 +129,12 @@ document.addEventListener('DOMContentLoaded', () => {
       navbar.classList.toggle('scrolled', window.scrollY > 20);
     });
   }
+  const dbHeader = document.querySelector('.dashboard-header');
+  if (dbHeader) {
+    window.addEventListener('scroll', () => {
+      dbHeader.classList.toggle('scrolled', window.scrollY > 20);
+    });
+  }
 
   // --- Mobile Hamburger Menu Handling ---
   const mobileToggle = document.getElementById('mobile-menu-toggle');

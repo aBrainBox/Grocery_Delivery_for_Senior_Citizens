@@ -53,7 +53,7 @@
 html {
   font-size: calc(16px * var(--font-scale));
   scroll-behavior: smooth;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 body {
@@ -61,7 +61,7 @@ body {
   background-color: var(--background);
   color: var(--text-primary);
   line-height: 1.6;
-  overflow-x: hidden;
+  overflow-x: clip;
   min-height: 100vh;
 }
 
@@ -120,6 +120,17 @@ h1, h2, h3, h4, h5, h6 {
   transition: var(--transition-smooth);
 }
 .navbar-custom.scrolled {
+  box-shadow: var(--box-shadow-md);
+}
+
+.dashboard-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--surface);
+  transition: var(--transition-smooth);
+}
+.dashboard-header.scrolled {
   box-shadow: var(--box-shadow-md);
 }
 
@@ -646,8 +657,9 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--text-secondary);
   font-weight: 550;
   font-size: 1.5rem;
-  margin-bottom: 12px;
+  margin-bottom: 0;
   overflow: hidden;
+  flex-shrink: 0;
 }
 .profile-avatar svg {
   width: 36px;
@@ -1110,8 +1122,7 @@ h1, h2, h3, h4, h5, h6 {
 [dir="rtl"] {
   text-align: right;
 }
-[dir="rtl"] .text-start,
-[dir="rtl"] .section-title-wrapper {
+[dir="rtl"] .text-start {
   text-align: right !important;
 }
 [dir="rtl"] .text-center {
@@ -1185,6 +1196,27 @@ h1, h2, h3, h4, h5, h6 {
 [dir="rtl"] .form-control-custom.pe-5 {
   padding-left: 3rem !important;
   padding-right: 16px !important;
+}
+
+[dir="rtl"] .form-check {
+  padding-left: 0 !important;
+  padding-right: 1.5em !important;
+}
+[dir="rtl"] .form-check .form-check-input {
+  float: right !important;
+  margin-left: 0 !important;
+  margin-right: -1.5em !important;
+}
+
+/* Reset Bootstrap padding/margins for flex form-checks (fixes overlapping in LTR & RTL) */
+.form-check.d-flex {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+.form-check.d-flex .form-check-input {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  float: none !important;
 }
 
 [dir="rtl"] .product-badge {
@@ -1268,6 +1300,25 @@ h1, h2, h3, h4, h5, h6 {
     gap: 8px !important;
     flex-wrap: wrap !important;
   }
+  
+  /* Profile card optimizations for tablet layout (e.g. 1024px) */
+  .profile-card {
+    padding: 12px !important;
+  }
+  .profile-avatar {
+    width: 48px !important;
+    height: 48px !important;
+    font-size: 1.25rem !important;
+  }
+  .profile-card h3.h5 {
+    font-size: 1.05rem !important;
+  }
+  .profile-card p {
+    font-size: 0.85rem !important;
+  }
+  .col-lg-4 .card:has(#caregiver-profiles-list) {
+    padding: 1.25rem !important;
+  }
 }
 
 /* --- Back to Top Button --- */
@@ -1329,10 +1380,23 @@ h1, h2, h3, h4, h5, h6 {
   body.auth-page .auth-settings-toggles {
     position: absolute !important;
     top: 20px !important;
-    left: 50% !important;
-    transform: translateX(-50%) !important;
-    right: auto !important;
+    right: 20px !important;
+    left: auto !important;
+    transform: none !important;
     margin: 0 !important;
+  }
+  
+  /* Stack buttons one by one in recurring section */
+  .rec-actions-group {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    gap: 8px !important;
+  }
+  .rec-actions-group .btn,
+  .rec-actions-group .badge {
+    width: 100% !important;
+    text-align: center;
   }
 }
 

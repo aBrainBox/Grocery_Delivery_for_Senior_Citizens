@@ -101,12 +101,16 @@ document.addEventListener('DOMContentLoaded', () => {
       card.setAttribute('data-id', p.id);
       card.setAttribute('role', 'button');
       card.setAttribute('tabindex', '0');
+      
+      const addressWords = p.address.split(' ');
+      const displayAddress = addressWords.slice(0, 2).join(' ') + (addressWords.length > 2 ? '...' : '');
+
       card.innerHTML = `
-        <div class="d-flex align-items-center gap-3">
-          <div class="profile-avatar">${p.avatar}</div>
-          <div>
-            <h3 class="h5 mb-1">${p.name}</h3>
-            <p class="text-muted mb-0 text-truncate" style="max-width: 180px;">${p.address}</p>
+        <div class="d-flex align-items-center gap-3 w-100">
+          <div class="profile-avatar flex-shrink-0">${p.avatar}</div>
+          <div class="flex-grow-1 min-w-0">
+            <h3 class="h5 mb-1 text-truncate">${p.name}</h3>
+            <p class="text-muted mb-0 text-truncate" style="max-width: 100%;">${displayAddress}</p>
           </div>
         </div>
       `;
@@ -191,7 +195,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <p class="text-muted mb-0 text-sm">Schedule: <strong>${rec.schedule}</strong> | Estimated Cost: ${rec.total}</p>
               <p class="text-muted mb-0 text-sm">Next Scheduled Delivery: <strong>${rec.nextDelivery}</strong></p>
             </div>
-            <div class="d-flex align-items-center gap-2">
+            <div class="d-flex align-items-center gap-2 rec-actions-group">
               <span class="badge ${isPaused ? 'bg-warning text-dark' : 'bg-primary text-white'} px-3 py-2">${rec.status}</span>
               <button class="btn btn-sm btn-outline-secondary btn-rec-toggle" data-id="${rec.id}">
                 ${isPaused ? 'Resume' : 'Pause'}
