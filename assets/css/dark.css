@@ -180,4 +180,62 @@
   border-top-color: var(--border) !important;
 }
 
+/* Dashboard Dark Mode Overrides */
+.dark-mode .dashboard-sidebar {
+  background-color: var(--surface) !important;
+  border-color: var(--border) !important;
+}
 
+.dark-mode .sidebar-user-card,
+.dark-mode .topbar-senior-badge {
+  background-color: var(--surface-hover) !important;
+  border-color: var(--border) !important;
+}
+
+.dark-mode .sidebar-support-card {
+  background: linear-gradient(135deg, rgba(74, 222, 128, 0.1), rgba(251, 191, 36, 0.1)) !important;
+  border-color: rgba(74, 222, 128, 0.25) !important;
+}
+
+.dark-mode .stat-metric-card,
+.dark-mode .senior-card-grid-item {
+  background-color: var(--surface) !important;
+  border-color: var(--border) !important;
+}
+
+.dark-mode .stat-metric-icon.icon-gold {
+  background-color: rgba(251, 191, 36, 0.18) !important;
+  color: var(--accent) !important;
+}
+
+.dark-mode .stat-metric-icon.icon-blue {
+  background-color: rgba(96, 165, 250, 0.18) !important;
+  color: var(--secondary) !important;
+}
+
+.dark-mode .stat-metric-icon.icon-purple {
+  background-color: rgba(168, 85, 247, 0.18) !important;
+  color: #c084fc !important;
+}
+
+.dark-mode .live-tracking-card {
+  background-color: var(--surface) !important;
+  border-color: var(--primary) !important;
+}
+
+.dark-mode .tracking-step-dot {
+  background-color: var(--surface) !important;
+  border-color: var(--border) !important;
+}
+
+.dark-mode .tracking-step.completed .tracking-step-dot {
+  background-color: var(--primary) !important;
+  border-color: var(--primary) !important;
+  color: #0b1220 !important;
+}
+
+.dark-mode .tracking-step.active .tracking-step-dot {
+  background-color: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: #0b1220 !important;
+}

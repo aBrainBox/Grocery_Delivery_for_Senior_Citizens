@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -30,16 +30,15 @@
   <nav class="navbar navbar-expand-xl navbar-custom" aria-label="Main Navigation">
     <div class="container">
       <a class="navbar-brand-custom" href="index.html">
-        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2"
-          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="36" height="36" fill="none" aria-hidden="true">
           <!-- Basket Handle -->
-          <path d="M8 9V6a4 4 0 0 1 8 0v3"></path>
+          <path d="M11 11V8.5C11 6.01 13.01 4 15.5 4h1C18.99 4 21 6.01 21 8.5V11" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Basket Top Rim -->
+          <path d="M5.5 11h21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
           <!-- Basket Body -->
-          <path d="M3 9h18v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9z"></path>
-          <!-- Basket Lower Mesh/Support -->
-          <path d="M5 13l1.5 6.5A1.5 1.5 0 0 0 8 21h8a1.5 1.5 0 0 0 1.5-1.5L19 13"></path>
-          <!-- Central Heart Emblem -->
-          <path d="M12 14.5c-1-1.2-2.5-1.2-2.5.4 0 1.2 2.5 2.8 2.5 2.8s2.5-1.6 2.5-2.8c0-1.6-1.5-1.6-2-.4z" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.5"></path>
+          <path d="M6.8 11.5l1.5 10.8A3.2 3.2 0 0 0 11.5 25h9a3.2 3.2 0 0 0 3.2-2.7l1.5-10.8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Warm Golden Care Heart -->
+          <path class="brand-heart" d="M16 21.8c-.18 0-.36-.07-.5-.2C13.2 19.5 11.5 17.9 11.5 16.2c0-1.5 1.1-2.7 2.6-2.7 1 0 1.9.5 2.5 1.4.6-.9 1.5-1.4 2.5-1.4 1.5 0 2.6 1.2 2.6 2.7 0 1.7-1.7 3.3-4 5.4-.14.13-.32.2-.5.2z" fill="var(--accent)"/>
         </svg>
         <span>Golden Care</span>
       </a>
@@ -143,46 +142,16 @@
                   <span>Start Shopping Now</span>
                 </span>
               </a>
-              <a href="home-2.html" class="btn-custom btn-outline-custom">Order for a Loved One</a>
+              <a href="home-2.html" class="btn-custom btn-accent-custom">Order for a Loved One</a>
             </div>
           </div>
           <div class="col-lg-6 hero-illustration text-center">
-            <!-- Accessible Senior Delivery SVG Illustration -->
-            <svg viewBox="0 0 500 400" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg"
-              aria-label="Illustration of a friendly helper delivering a grocery box to an elder citizen at their doorstep">
-              <rect width="100%" height="100%" fill="none" />
-              <!-- Background home door -->
-              <rect x="320" y="80" width="120" height="280" rx="10" fill="#e2e8f0" />
-              <rect x="330" y="90" width="100" height="270" rx="5" fill="#f1f5f9" />
-              <circle cx="345" cy="220" r="8" fill="#d97706" />
-              <rect x="320" y="340" width="120" height="20" fill="#cbd5e1" />
-
-              <!-- Pathway / Ground -->
-              <ellipse cx="250" cy="350" rx="220" ry="30" fill="#cbd5e1" opacity="0.6" />
-
-              <!-- Senior Character (Betty) -->
-              <circle cx="180" cy="160" r="30" fill="#fed7aa" />
-              <path d="M150 145c10-25 50-25 60 0s0 20 0 20h-60v-20z" fill="#e2e8f0" /> <!-- Gray Hair -->
-              <path d="M150 190c-15 10-10 40-10 70h80c0-30 5-60-10-70l-30 20-30-20z" fill="#1e3a8a" />
-              <!-- Blue Dress -->
-              <!-- Walking stick -->
-              <path d="M140 210c-5-5-2-20-2-20" stroke="#78350f" stroke-width="5" stroke-linecap="round" />
-              <line x1="138" y1="210" x2="138" y2="280" stroke="#78350f" stroke-width="4" />
-
-              <!-- Delivery Assistant (Friendly professional) -->
-              <circle cx="280" cy="150" r="28" fill="#fbcfe8" />
-              <path d="M260 140c5-10 30-10 35 0v10h-35v-10z" fill="#475569" /> <!-- Cap -->
-              <path d="M250 178c-10 10-10 30-5 62h70c5-32 5-52-5-62l-30 15-30-15z" fill="#166534" />
-              <!-- Green Jacket -->
-
-              <!-- Grocery Box -->
-              <rect x="210" y="210" width="70" height="50" rx="5" fill="#d97706" />
-              <path d="M210 220h70v10h-70z" fill="#b45309" />
-              <!-- Carrot & bread popping out -->
-              <path d="M220 190l10 20h-20z" fill="#f97316" />
-              <path d="M222 185s3 3 0 10" stroke="#22c55e" stroke-width="3" />
-              <rect x="245" y="195" width="20" height="20" rx="3" fill="#fef08a" />
-            </svg>
+            <div class="position-relative d-inline-block w-100">
+              <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&q=80&w=800&h=600"
+                alt="Friendly grocery delivery care for seniors at home"
+                class="img-fluid shadow-lg"
+                style="border-radius: var(--border-radius-lg); max-height: 400px; width: 100%; object-fit: cover; border: 3px solid rgba(22, 101, 52, 0.15);">
+            </div>
           </div>
         </div>
       </div>
@@ -670,16 +639,15 @@
       <div class="row g-4">
         <div class="col-sm-6 col-md-6 col-xl-3">
           <a class="footer-logo" href="index.html">
-            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="32" height="32" fill="none" aria-hidden="true">
               <!-- Basket Handle -->
-              <path d="M8 9V6a4 4 0 0 1 8 0v3"></path>
+              <path d="M11 11V8.5C11 6.01 13.01 4 15.5 4h1C18.99 4 21 6.01 21 8.5V11" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- Basket Top Rim -->
+              <path d="M5.5 11h21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
               <!-- Basket Body -->
-              <path d="M3 9h18v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9z"></path>
-              <!-- Basket Lower Mesh/Support -->
-              <path d="M5 13l1.5 6.5A1.5 1.5 0 0 0 8 21h8a1.5 1.5 0 0 0 1.5-1.5L19 13"></path>
-              <!-- Central Heart Emblem -->
-              <path d="M12 14.5c-1-1.2-2.5-1.2-2.5.4 0 1.2 2.5 2.8 2.5 2.8s2.5-1.6 2.5-2.8c0-1.6-1.5-1.6-2-.4z" fill="var(--accent)" stroke="var(--accent)" stroke-width="0.5"></path>
+              <path d="M6.8 11.5l1.5 10.8A3.2 3.2 0 0 0 11.5 25h9a3.2 3.2 0 0 0 3.2-2.7l1.5-10.8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- Warm Golden Care Heart -->
+              <path class="brand-heart" d="M16 21.8c-.18 0-.36-.07-.5-.2C13.2 19.5 11.5 17.9 11.5 16.2c0-1.5 1.1-2.7 2.6-2.7 1 0 1.9.5 2.5 1.4.6-.9 1.5-1.4 2.5-1.4 1.5 0 2.6 1.2 2.6 2.7 0 1.7-1.7 3.3-4 5.4-.14.13-.32.2-.5.2z" fill="var(--accent)"/>
             </svg>
             <span>Golden Care</span>
           </a>
