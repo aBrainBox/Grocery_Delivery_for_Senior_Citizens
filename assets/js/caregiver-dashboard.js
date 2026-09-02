@@ -184,11 +184,13 @@ document.addEventListener('DOMContentLoaded', () => {
   function openMobileDrawer() {
     if (sidebar) sidebar.classList.add('show');
     if (sidebarOverlay) sidebarOverlay.classList.add('show');
+    if (mobileToggle) mobileToggle.setAttribute('aria-expanded', 'true');
   }
 
   function closeMobileDrawer() {
     if (sidebar) sidebar.classList.remove('show');
     if (sidebarOverlay) sidebarOverlay.classList.remove('show');
+    if (mobileToggle) mobileToggle.setAttribute('aria-expanded', 'false');
   }
 
   // =========================================================================

@@ -1510,17 +1510,40 @@ h1, h2, h3, h4, h5, h6 {
   padding: 6px 10px !important;
   border-radius: var(--border-radius-sm);
   background-color: transparent;
+  transition: var(--transition-fast);
+}
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 3px rgba(22, 101, 52, 0.25);
+  outline: none;
 }
 .navbar-toggler-icon {
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23166534' stroke-width='2.5' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+  transition: transform 0.2s ease-in-out;
+}
+.navbar-toggler[aria-expanded="true"] .navbar-toggler-icon,
+.navbar-toggler.active .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23166534' stroke-width='2.5' stroke-linecap='round' stroke-miterlimit='10' d='M6 6L24 24M6 24L24 6'/%3e%3c/svg%3e") !important;
 }
 
 /* Dark mode style overrides for menu toggler */
+.dark-mode .navbar-toggler {
+  border-color: var(--border) !important;
+  background-color: var(--surface-hover) !important;
+}
+.dark-mode .navbar-toggler:focus {
+  box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.3) !important;
+}
 .dark-mode .navbar-toggler-icon {
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%234ade80' stroke-width='2.5' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
 }
-.dark-mode .navbar-toggler {
-  border-color: var(--border) !important;
+.dark-mode .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon,
+.dark-mode .navbar-toggler.active .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%234ade80' stroke-width='2.5' stroke-linecap='round' stroke-miterlimit='10' d='M6 6L24 24M6 24L24 6'/%3e%3c/svg%3e") !important;
+}
+
+/* Universal close button styling */
+.btn-close:focus {
+  box-shadow: 0 0 0 3px rgba(22, 101, 52, 0.25) !important;
 }
 
 /* ==========================================================================
@@ -1532,7 +1555,7 @@ h1, h2, h3, h4, h5, h6 {
   min-height: 100vh;
   background-color: var(--background);
   position: relative;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* --- Dashboard Sidebar --- */
@@ -1697,6 +1720,16 @@ h1, h2, h3, h4, h5, h6 {
   z-index: 1030;
   gap: 16px;
   box-shadow: var(--box-shadow-sm);
+  width: 100%;
+  box-sizing: border-box;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: box-shadow var(--transition-smooth), background-color var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.dashboard-topbar.scrolled,
+.dashboard-header.scrolled {
+  box-shadow: var(--box-shadow-md);
 }
 
 .topbar-senior-badge {

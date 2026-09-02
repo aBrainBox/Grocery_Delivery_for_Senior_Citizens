@@ -168,8 +168,22 @@
   border-bottom-color: var(--border) !important;
 }
 
+/* Universal Close Button styling in Dark Mode */
+.dark-mode .btn-close,
+.dark-mode #mobile-sidebar-close,
 .dark-mode .modal-header .btn-close {
-  filter: invert(1) grayscale(1) brightness(2) !important;
+  filter: invert(1) grayscale(100%) brightness(200%) !important;
+  opacity: 0.9 !important;
+}
+
+.dark-mode .btn-close:hover,
+.dark-mode .btn-close:focus,
+.dark-mode #mobile-sidebar-close:hover,
+.dark-mode #mobile-sidebar-close:focus,
+.dark-mode .modal-header .btn-close:hover,
+.dark-mode .modal-header .btn-close:focus {
+  opacity: 1 !important;
+  outline: none;
 }
 
 .dark-mode .modal-title {
@@ -181,6 +195,12 @@
 }
 
 /* Dashboard Dark Mode Overrides */
+.dark-mode .dashboard-topbar,
+.dark-mode .dashboard-header {
+  background-color: var(--surface) !important;
+  border-bottom-color: var(--border) !important;
+}
+
 .dark-mode .dashboard-sidebar {
   background-color: var(--surface) !important;
   border-color: var(--border) !important;

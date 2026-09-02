@@ -129,11 +129,11 @@ document.addEventListener('DOMContentLoaded', () => {
       navbar.classList.toggle('scrolled', window.scrollY > 20);
     });
   }
-  const dbHeader = document.querySelector('.dashboard-header');
+  const dbHeader = document.querySelector('.dashboard-header, .dashboard-topbar');
   if (dbHeader) {
     window.addEventListener('scroll', () => {
       dbHeader.classList.toggle('scrolled', window.scrollY > 20);
-    });
+    }, { passive: true });
   }
 
   // --- Mobile Hamburger Menu Handling ---
@@ -145,14 +145,25 @@ document.addEventListener('DOMContentLoaded', () => {
       e.stopPropagation();
       const isExpanded = mobileToggle.getAttribute('aria-expanded') === 'true';
       mobileToggle.setAttribute('aria-expanded', !isExpanded);
+      mobileToggle.classList.toggle('active', !isExpanded);
       navContainer.classList.toggle('show');
     });
 
     // Close when clicking outside navbar
     document.addEventListener('click', (e) => {
-      if (!navbar.contains(e.target)) {
+      if (navbar && !navbar.contains(e.target)) {
         navContainer.classList.remove('show');
         mobileToggle.setAttribute('aria-expanded', 'false');
+        mobileToggle.classList.remove('active');
+      }
+    });
+
+    // Close menu when clicking navigation link on mobile
+    navContainer.addEventListener('click', (e) => {
+      if (e.target.tagName === 'A' && !e.target.classList.contains('dropdown-toggle')) {
+        navContainer.classList.remove('show');
+        mobileToggle.setAttribute('aria-expanded', 'false');
+        mobileToggle.classList.remove('active');
       }
     });
   }
